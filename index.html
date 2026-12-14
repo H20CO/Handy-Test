@@ -1,0 +1,1611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f0d12">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<title>Handy Link</title>
+<style>
+:root{--bg:#0f0d12;--card:#18151c;--line:#2d2832;--ink:#f6f1f4;--mute:#a69da9;--acc:#ff6b57;--red:#e5233a;--ok:#39d98a;--warn:#ffb02e;--panel:rgba(22,19,26,.93);color-scheme:dark}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body{overflow:hidden;overscroll-behavior:none}
+[hidden]{display:none!important}
+.screen{position:fixed;inset:0;overflow-y:auto;padding:calc(env(safe-area-inset-top) + 22px) 18px calc(env(safe-area-inset-bottom) + 28px)}
+.wrap{max-width:520px;margin:0 auto}
+h1{font-size:40px;line-height:1.05;margin:8px 0 10px;letter-spacing:-.02em}
+h2{font-size:26px;line-height:1.1;margin:6px 0 4px}
+h3{font-size:15px;margin:0 0 10px;color:var(--mute);font-weight:600}
+p{margin:0 0 12px;color:var(--mute)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin:14px 0}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:54px;border:0;border-radius:14px;font-family:inherit;font-weight:600;font-size:17px;line-height:1;color:var(--ink);background:#2a2530;cursor:pointer}
+.btn.pri{background:var(--acc);color:#1a0d0a}
+.btn.ghost{background:transparent;border:1px solid var(--line)}
+.btn.sm{min-height:44px;font-size:15px;width:auto;padding:0 16px}
+.btn:active{transform:scale(.98)}
+.btn:disabled{opacity:.45}
+.row{display:flex;gap:10px;align-items:center}
+.row>*{flex:1}
+label.f{display:block;font-size:14px;color:var(--mute);margin:12px 0 6px}
+input[type=text]{width:100%;height:50px;border-radius:12px;border:1px solid var(--line);background:#0f0d12;color:var(--ink);font-family:inherit;font-size:16px;padding:0 14px}
+input[type=text]:focus{outline:2px solid var(--acc);outline-offset:1px}
+.code{text-transform:lowercase;letter-spacing:.18em;font-weight:700}
+.sw{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px;font-size:15px}
+.sw input{appearance:none;-webkit-appearance:none;flex:none;width:52px;height:30px;border-radius:30px;background:#3a3440;position:relative;transition:background .2s;margin:0}
+.sw input::after{content:"";position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:#fff;transition:transform .2s}
+.sw input:checked{background:var(--acc)}
+.sw input:checked::after{transform:translateX(22px)}
+.sw small{display:block;color:var(--mute);font-size:13px}
+.rng{margin:10px 0 4px}
+.rng .lab{display:flex;justify-content:space-between;font-size:14px;color:var(--mute);margin-bottom:6px}
+.rng output{color:var(--ink);font-weight:700}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:30px;background:transparent;margin:0}
+input[type=range]::-webkit-slider-runnable-track{height:8px;border-radius:8px;background:#3a3440}
+input[type=range]::-moz-range-track{height:8px;border-radius:8px;background:#3a3440}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;border-radius:50%;background:var(--ink);margin-top:-10px;border:0;box-shadow:0 2px 8px #0008}
+input[type=range]::-moz-range-thumb{width:28px;height:28px;border-radius:50%;background:var(--ink);border:0}
+input[type=range]:disabled{opacity:.4}
+.status{font-size:14px;margin-top:8px;min-height:20px}
+.status.ok{color:var(--ok)}.status.bad{color:var(--warn)}
+details summary{cursor:pointer;color:var(--mute);font-size:14px;padding:6px 0}
+.note{font-size:13px;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- HOME -->
+<style>
+.hero{height:34vh;min-height:200px;border-radius:24px;margin:6px 0 18px;background:radial-gradient(120% 90% at 20% 10%,#ff6b57 0%,#b8323f 38%,#3b1630 72%,#18101b 100%);position:relative;overflow:hidden}
+.hero svg{position:absolute;inset:0;width:100%;height:100%}
+</style>
+<section id="home" class="screen">
+  <div class="wrap">
+    <div class="hero" aria-hidden="true">
+      <svg viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice">
+        <g fill="none" stroke="#fff" stroke-opacity=".9" stroke-width="3" stroke-linecap="round">
+          <rect x="70" y="58" width="92" height="150" rx="18" fill="#0f0d12" fill-opacity=".35"/>
+          <rect x="238" y="58" width="92" height="150" rx="18" fill="#0f0d12" fill-opacity=".35"/>
+          <path d="M172 118c18-22 38-22 56 0" stroke-dasharray="2 9"/>
+          <path d="M172 140c18 22 38 22 56 0" stroke-dasharray="2 9"/>
+          <path d="M92 168h48M260 168h48" stroke-opacity=".5"/>
+          <circle cx="116" cy="110" r="18" stroke-opacity=".7"/>
+          <path d="M278 104v22M294 96v38M310 108v14"/>
+        </g>
+      </svg>
+    </div>
+    <h1>Handy Link</h1>
+    <p>A video call and a remote for The Handy on one screen. Works phone to phone. Your connection key never leaves your phone.</p>
+    <button class="btn pri" id="goHost">I have the Handy</button>
+    <div class="card">
+      <h3>Joining someone?</h3>
+      <div class="row">
+        <input type="text" id="homeCode" class="code" placeholder="room code" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="12">
+        <button class="btn sm" id="goJoin" style="flex:none">Join</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOST SETUP -->
+<section id="host" class="screen" hidden>
+  <div class="wrap">
+    <button class="btn ghost sm" data-back>Back</button>
+    <h2 style="margin-top:14px">Set up your Handy</h2>
+    <p>Put the Handy online first (Wi-Fi on), then paste its connection key.</p>
+    <div class="card">
+      <label class="f" for="hKey">Connection key</label>
+      <input type="text" id="hKey" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="e.g. aB3dE5">
+      <details style="margin-top:10px">
+        <summary>Handy 2 or firmware 4? Add an Application ID</summary>
+        <p class="note" style="margin-top:6px">Newer firmware uses Handy's API v3, which needs a free Application ID from a HandyFeeling developer account. Leave it empty to use the older API v2.</p>
+        <input type="text" id="hApp" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Application ID (optional)">
+      </details>
+      <div class="row" style="margin-top:12px">
+        <button class="btn sm" id="hTest">Test connection</button>
+        <button class="btn sm ghost" id="hJiggle">Test move</button>
+      </div>
+      <div class="status" id="hStatus"></div>
+      <label class="sw" style="margin-top:4px"><span>Remember on this phone</span><input type="checkbox" id="hRemember" checked></label>
+    </div>
+
+    <div class="card">
+      <h3>Your limits (partner can't go past these)</h3>
+      <div class="rng"><div class="lab"><span>Max speed</span><output id="hMaxOut">70%</output></div><input type="range" id="hMax" min="10" max="100" value="70"></div>
+      <div class="rng"><div class="lab"><span>Highest stroke point</span><output id="hCeilOut">100%</output></div><input type="range" id="hCeil" min="10" max="100" value="100"></div>
+      <div class="rng"><div class="lab"><span>Lowest stroke point</span><output id="hFloorOut">0%</output></div><input type="range" id="hFloor" min="0" max="90" value="0"></div>
+      <label class="sw"><span>Partner can control right away<small>You can pause their controls any time</small></span><input type="checkbox" id="hAllow" checked></label>
+      <label class="sw"><span>Stop if partner disconnects</span><input type="checkbox" id="hAuto" checked></label>
+    </div>
+
+    <div class="card">
+      <h3>Call</h3>
+      <label class="sw"><span>Camera on</span><input type="checkbox" id="hCam" checked></label>
+      <label class="sw"><span>Mic on</span><input type="checkbox" id="hMic" checked></label>
+    </div>
+    <button class="btn pri" id="hStart">Start session</button>
+  </div>
+</section>
+
+<!-- JOIN SETUP -->
+<section id="join" class="screen" hidden>
+  <div class="wrap">
+    <button class="btn ghost sm" data-back>Back</button>
+    <h2 style="margin-top:14px">Join a session</h2>
+    <p>You'll see and hear each other, and you get the controls.</p>
+    <div class="card">
+      <label class="f" for="jCode">Room code</label>
+      <input type="text" id="jCode" class="code" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="12">
+      <label class="f" for="jName">Your name (the host sees it)</label>
+      <input type="text" id="jName" maxlength="24" autocomplete="nickname" placeholder="optional">
+      <label class="sw" style="margin-top:8px"><span>Camera on</span><input type="checkbox" id="jCam" checked></label>
+      <label class="sw"><span>Mic on</span><input type="checkbox" id="jMic" checked></label>
+    </div>
+    <button class="btn pri" id="jStart">Join</button>
+  </div>
+</section>
+
+<!-- SESSION -->
+<style>
+#session{padding:0;overflow:hidden;background:#000}
+#remote{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#000}
+#remoteEmpty{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:calc(env(safe-area-inset-top) + 205px) 22px 0;text-align:center;color:var(--mute);background:radial-gradient(90% 60% at 50% 0%,#3b1630,#0f0d12 70%)}
+#self{position:absolute;top:calc(env(safe-area-inset-top) + 66px);right:12px;width:90px;height:122px;object-fit:cover;border-radius:14px;border:2px solid #ffffff40;z-index:3;background:#111}
+#self.mirror{transform:scaleX(-1)}
+.topbar{position:absolute;top:0;left:0;right:0;z-index:4;padding:calc(env(safe-area-inset-top) + 10px) 12px 14px;display:flex;align-items:center;gap:8px;background:linear-gradient(#000b,#0000)}
+.pills{display:flex;flex-direction:column;gap:4px;flex:1}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;width:max-content;max-width:100%;padding:3px 10px;border-radius:20px;background:#0009;white-space:nowrap}
+.pill>span{overflow:hidden;text-overflow:ellipsis}
+.pill.rec{background:var(--red);color:#fff;cursor:pointer}.pill.rec i{background:#fff;animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.ib.recon{background:var(--red)}
+
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--mute);flex:none}
+.pill.ok i{background:var(--ok)}.pill.bad i{background:var(--warn)}
+.ib{flex:none;width:40px;height:40px;border-radius:50%;border:0;background:#ffffff26;display:grid;place-items:center;color:#fff;cursor:pointer}
+.ib svg{width:22px;height:22px;fill:currentColor}
+.ib.off{background:#fff;color:#111}
+.ib.end{background:var(--red)}
+.ib.end.arm{width:auto;padding:0 14px;border-radius:22px;font-family:inherit;font-weight:600;font-size:14px}
+#tapPlay{position:absolute;left:50%;top:40%;transform:translate(-50%,-50%);z-index:6;width:auto;padding:0 22px}
+#invite{margin-top:14px;width:100%;max-width:420px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;text-align:left;color:var(--ink)}
+#invite .big{font-size:34px;font-weight:800;letter-spacing:.2em;margin:2px 0 8px}
+#invite .lnk{font-size:13px;color:var(--mute);word-break:break-all;margin-bottom:12px}
+</style>
+<section id="session" class="screen" hidden>
+  <video id="remote" playsinline autoplay></video>
+  <div id="remoteEmpty">
+    <div id="emptyMsg">Waiting for partner…</div>
+    <div id="invite" hidden>
+      <h3>Send this to your partner</h3>
+      <div class="big" id="invCode">------</div>
+      <div class="lnk" id="invLink"></div>
+      <div class="row"><button class="btn sm" id="invCopy">Copy link</button><button class="btn sm pri" id="invShare">Share</button></div>
+    </div>
+    <button class="btn sm" id="rejoin" hidden style="margin-top:14px">Reconnect</button>
+  </div>
+  <video id="self" class="mirror" playsinline autoplay muted></video>
+  <button class="btn sm" id="saveShown" hidden>Save this photo</button>
+  <button class="btn pri" id="tapPlay" hidden>Tap to hear and see your partner</button>
+  <div class="topbar">
+    <div class="pills">
+      <span class="pill" id="pPeer"><i></i><span>Connecting…</span></span>
+      <span class="pill" id="pHandy"><i></i><span>Handy</span></span>
+      <span class="pill rec" id="pRec" role="button" hidden><i></i><span>REC</span></span>
+    </div>
+    <button class="ib" id="bRec" aria-label="Record" hidden><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/></svg></button>
+    <button class="ib" id="bMic" aria-label="Microphone"><span class="lvl" id="micLvl"></span><svg viewBox="0 0 24 24"><path d="M12 15a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3Zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-2.1a7 7 0 0 0 6-6.9h-2Z"/></svg></button>
+    <button class="ib" id="bCam" aria-label="Camera"><svg viewBox="0 0 24 24"><path d="M15 8a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-2.5l4 3v-9l-4 3V8Z"/></svg></button>
+    <button class="ib" id="bFlip" aria-label="Flip camera"><svg viewBox="0 0 24 24"><path d="M12 5V2L8 6l4 4V7a5 5 0 0 1 5 5h2a7 7 0 0 0-7-7Zm0 12a5 5 0 0 1-5-5H5a7 7 0 0 0 7 7v3l4-4-4-4v3Z"/></svg></button>
+    <button class="ib end" id="bEnd" aria-label="End session"><svg viewBox="0 0 24 24"><path d="M12 9c-2.6 0-5 .5-7.3 1.6-.6.3-.9.9-.8 1.5l.4 2.3c.1.6.7 1 1.3.9l2.6-.5c.5-.1.9-.6.9-1.1v-1.6a12 12 0 0 1 5.8 0v1.6c0 .5.4 1 .9 1.1l2.6.5c.6.1 1.2-.3 1.3-.9l.4-2.3c.1-.6-.2-1.2-.8-1.5A16 16 0 0 0 12 9Z"/></svg></button>
+  </div>
+
+  <div class="drawer" id="mediaPanel" hidden>
+    <div class="head"><b>What you show</b><button class="btn sm ghost" id="mpClose" style="width:auto">Done</button></div>
+    <div class="srcs" id="srcBtns"><button data-src="camera">Camera</button><button data-src="off">Nothing</button><button data-src="screen" id="srcScreen">Screen</button><button data-src="media">Photos &amp; videos</button></div>
+    <button class="btn" id="mpAdd">Add photos or videos</button>
+    <input type="file" id="mpFile" accept="image/*,video/*" multiple hidden>
+    <p class="note" id="mpEmpty" style="margin-top:10px">Pick photos or videos from your phone and tap one to show it on the call. The controls keep working while it plays.</p>
+    <div class="grid" id="mpGrid"></div>
+    <div class="row" id="mpNow" hidden><button class="btn sm" id="mpPlay">Pause</button><button class="btn sm" id="mpSound">Sound on</button></div>
+    <label class="sw" id="allowRow"><span>Let the host save what I show<small>You get a notice every time they save something</small></span><input type="checkbox" id="mpAllow" checked></label>
+  </div>
+  <div class="drawer" id="chatPanel" hidden>
+    <div class="head"><b>Chat</b><button class="btn sm ghost" id="chatClose" style="width:auto">Done</button></div>
+    <div class="chatlist" id="chatList"><p class="note" id="chatEmpty">Messages only live on your two phones and disappear when the session ends.</p></div>
+    <form class="chatform" id="chatForm" autocomplete="off"><input type="text" id="chatInput" maxlength="500" placeholder="Message" enterkeyhint="send"><button class="btn sm pri" style="width:auto">Send</button></form>
+  </div>
+  <div id="chatPop" aria-live="polite"></div>
+  <div id="mediaStash" aria-hidden="true" style="position:fixed;left:-20px;top:-20px;width:2px;height:2px;overflow:hidden;opacity:0;pointer-events:none"></div>
+
+  <style>
+  .sheet{position:absolute;left:0;right:0;bottom:0;z-index:5;background:var(--panel);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-radius:22px 22px 0 0;padding:6px 16px calc(env(safe-area-inset-bottom) + 14px);max-height:74dvh;overflow-y:auto;max-width:640px;margin:0 auto}
+  .handle{display:block;width:100%;height:26px;border:0;background:transparent;cursor:pointer;position:relative}
+  .handle::after{content:"";position:absolute;left:50%;top:10px;width:44px;height:5px;margin-left:-22px;border-radius:5px;background:#ffffff55}
+  .run{min-height:64px;font-size:20px;letter-spacing:.02em}
+  .run.going{background:var(--red);color:#fff}
+  .meter{height:6px;border-radius:6px;background:#ffffff1a;margin:10px 0 2px;overflow:hidden}
+  .meter b{display:block;height:100%;width:0;background:var(--acc);transition:width .2s linear}
+  .tabs{display:flex;background:#0f0d12;border-radius:12px;padding:4px;margin:12px 0 4px}
+  .tabs button{flex:1;min-height:40px;border:0;border-radius:9px;background:transparent;color:var(--mute);font-family:inherit;font-weight:600;font-size:15px;cursor:pointer}
+  .tabs button.on{background:#2d2832;color:var(--ink)}
+  .chips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px}
+  .chips button{min-height:44px;border-radius:12px;border:1px solid var(--line);background:transparent;color:var(--ink);font-family:inherit;font-weight:600;font-size:14px;cursor:pointer}
+  .chips button.on{background:var(--acc);border-color:var(--acc);color:#1a0d0a}
+  #pad{position:relative;height:34dvh;min-height:200px;border-radius:18px;margin-top:10px;background:linear-gradient(#ff6b5733,#ff6b5708 60%,#ff6b5722);border:1px solid var(--line);touch-action:none;user-select:none;-webkit-user-select:none;overflow:hidden}
+  #pad span{position:absolute;inset:auto 0 12px;text-align:center;font-size:13px;color:var(--mute);pointer-events:none}
+  #pad .tick{position:absolute;left:12px;font-size:12px;color:var(--mute);pointer-events:none}
+  #padDot{position:absolute;left:0;right:0;height:4px;background:var(--acc);top:50%;box-shadow:0 0 18px var(--acc);pointer-events:none}
+  .compact .more{display:none}
+  .locked .ctl{opacity:.35;pointer-events:none}
+  .lockMsg{display:none;margin:8px 0 0;font-size:14px;color:var(--warn);text-align:center}
+  .locked .lockMsg{display:block}
+  .hostbox{border-top:1px solid var(--line);margin-top:14px;padding-top:8px}
+  #log{font:12px/1.4 ui-monospace,Menlo,monospace;color:var(--mute);white-space:pre-wrap;max-height:120px;overflow:auto;margin:6px 0 0}
+  </style>
+  <div class="sheet compact" id="sheet">
+    <button class="handle" id="sheetToggle" aria-label="Show more or fewer controls"></button>
+    <div class="note" id="moreHint" style="text-align:center;margin:-6px 0 8px">Tap the bar for patterns, Touch mode and stroke</div>
+    <div class="runrow">
+      <button class="btn pri run" id="runBtn">Start</button>
+      <button class="chatbtn" id="bShow" aria-label="Show photos, videos or screen"><svg viewBox="0 0 24 24"><path d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm1 12h14l-4.5-6-3.5 4.5-2.5-3L5 17Zm3-7a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"/></svg></button>
+      <button class="chatbtn" id="bHide" aria-label="Hide controls"><svg viewBox="0 0 24 24"><path d="M2.3 3.7 3.7 2.3l18 18-1.4 1.4-3.3-3.3A10.7 10.7 0 0 1 12 19.5C6.5 19.5 2.7 15.6 1 12c.8-1.7 2.1-3.6 3.9-5.1L2.3 3.7Zm5 5A5 5 0 0 0 14.3 15.7l-1.6-1.6A2.5 2.5 0 0 1 9.9 11.3L7.3 8.7ZM12 4.5c5.5 0 9.3 3.9 11 7.5-.7 1.5-1.8 3.1-3.2 4.5l-3-3a5 5 0 0 0-6.3-6.3L8.2 5c1.2-.3 2.5-.5 3.8-.5Z"/></svg></button>
+      <button class="chatbtn" id="bChat" aria-label="Chat"><svg viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z"/></svg><span class="badge" id="chatBadge" hidden>1</span></button>
+    </div>
+    <div class="meter" aria-hidden="true"><b id="meter"></b></div>
+    <div class="lockMsg">The host has paused your controls. STOP still works.</div>
+    <div class="ctl">
+      <div class="more">
+        <div class="tabs" role="tablist">
+          <button data-mode="hamp" class="on">Speed</button>
+          <button data-mode="pos">Touch</button>
+        </div>
+      </div>
+      <div id="pHamp">
+        <div class="rng"><div class="lab"><span>Intensity</span><output id="intOut">40%</output></div><input type="range" id="intensity" min="0" max="100" value="40"></div>
+        <div class="more"><div class="chips" id="patterns"></div></div>
+      </div>
+      <div id="pPos" hidden>
+        <div id="pad"><div class="tick" style="top:10px">Top</div><div class="tick" style="bottom:34px">Bottom</div><div id="padDot"></div><span>Slide your finger up and down</span></div>
+      </div>
+      <div class="more">
+        <div class="rng"><div class="lab"><span>Stroke top</span><output id="maxOut">100%</output></div><input type="range" id="sMax" min="5" max="100" value="100"></div>
+        <div class="rng"><div class="lab"><span>Stroke bottom</span><output id="minOut">0%</output></div><input type="range" id="sMin" min="0" max="95" value="0"></div>
+      </div>
+    </div>
+    <div class="hostbox more" id="hostBox" hidden>
+      <label class="sw"><span>Partner can control</span><input type="checkbox" id="sAllow" checked></label>
+      <div class="rng"><div class="lab"><span>Max speed (your limit)</span><output id="sMaxSpOut">70%</output></div><input type="range" id="sMaxSp" min="10" max="100" value="70"></div>
+      <div class="lab note" style="margin-top:8px">Recording layout</div>
+      <div class="chips" id="recLayout" style="margin-top:6px;grid-template-columns:repeat(2,minmax(0,1fr))"><button data-l="side">Side by side</button><button data-l="both">Stacked</button><button data-l="me">Just me</button><button data-l="partner">Just partner</button></div>
+      <label class="sw"><span>Show the chat in recordings</span><input type="checkbox" id="recChat" checked></label>
+      <div id="recList"></div>
+      <div id="savedList"></div>
+      <button class="btn sm" id="saveAll" style="width:100%;margin-top:12px">Save everything from this session</button>
+      <details><summary>Device log</summary><pre id="log"></pre></details>
+    </div>
+  </div>
+</section>
+
+<style>
+#toast{position:fixed;left:50%;top:calc(env(safe-area-inset-top) + 70px);transform:translate(-50%,-20px);z-index:50;background:#fff;color:#111;font-weight:600;font-size:15px;padding:10px 16px;border-radius:14px;opacity:0;pointer-events:none;transition:.25s;max-width:90vw;text-align:center}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+</style>
+<div id="toast" role="status" aria-live="polite"></div>
+<style>
+.modal{position:fixed;inset:0;z-index:60;background:#000b;display:grid;place-items:center;padding:20px}
+.mbox{width:100%;max-width:400px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}
+.mbox h3{color:var(--ink);font-size:20px;margin:0 0 8px}
+.mbox .row{margin-top:16px}
+.recItem{display:flex;align-items:center;gap:10px;justify-content:space-between;margin-top:10px;font-size:14px}
+</style>
+<div class="modal" id="modal" hidden><div class="mbox" role="dialog" aria-modal="true"><h3 id="mTitle"></h3><p id="mText"></p><div class="row" id="mBtns"></div></div></div>
+
+<style>
+.ib.on{background:var(--acc);color:#1a0d0a}
+#bMic{position:relative;overflow:hidden}
+#bMic svg{position:relative;z-index:1}
+.lvl{position:absolute;left:0;right:0;bottom:0;height:0;background:var(--ok);transition:height .08s linear}
+.runrow{display:flex;gap:8px}
+.runrow .run{flex:1}
+.chatbtn{flex:none;position:relative;width:52px;min-height:64px;border:0;border-radius:14px;background:#2a2530;color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.chatbtn svg{width:24px;height:24px;fill:currentColor}
+.chatbtn.on{background:var(--acc);color:#1a0d0a}
+#bFlip{position:absolute;top:calc(env(safe-area-inset-top) + 154px);right:16px;width:32px;height:32px;background:#000a}
+#bFlip svg{width:18px;height:18px}
+#remote.fit{object-fit:contain}
+.ui-off .sheet,.ui-off .drawer,.ui-off .ib,.ui-off #pPeer,.ui-off #pHandy,.ui-off #self,.ui-off #saveShown,.ui-off #invite,.ui-off #emptyMsg,.ui-off #rejoin{display:none!important}
+.ui-off .topbar{background:none}
+.ui-off #chatPop{top:calc(env(safe-area-inset-top) + 50px);right:12px}
+.badge{position:absolute;top:-6px;right:-6px;min-width:22px;height:22px;padding:0 6px;border-radius:11px;background:var(--red);color:#fff;font-size:12px;font-weight:700;display:grid;place-items:center}
+.chatlist{display:flex;flex-direction:column;gap:6px;max-height:45dvh;overflow-y:auto;padding:2px 0 12px}
+.msg{max-width:80%;padding:8px 12px;border-radius:16px;background:#2d2832;align-self:flex-start;overflow-wrap:anywhere;font-size:15px;line-height:1.35}
+.msg.me{align-self:flex-end;background:var(--acc);color:#1a0d0a}
+.msg small{display:block;font-size:11px;font-weight:700;opacity:.75;margin-bottom:2px}
+.chatform{display:flex;gap:8px}
+.chatform input{flex:1}
+#chatPop{position:absolute;left:12px;right:112px;top:calc(env(safe-area-inset-top) + 122px);z-index:4;display:flex;flex-direction:column;align-items:flex-start;gap:6px;pointer-events:none}
+#chatPop .msg{background:#000c;color:#fff;max-width:100%;animation:pop .2s ease-out}
+@keyframes pop{from{opacity:0;transform:translateY(6px)}}
+#saveShown{position:absolute;left:12px;top:calc(env(safe-area-inset-top) + 66px);z-index:4;background:#000b;border:1px solid #ffffff40;width:auto}
+.drawer{position:absolute;left:0;right:0;bottom:0;z-index:7;max-width:640px;margin:0 auto;background:var(--panel);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-radius:22px 22px 0 0;padding:16px 16px calc(env(safe-area-inset-bottom) + 16px);max-height:80dvh;overflow-y:auto}
+.drawer .head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+.drawer .head b{font-size:19px}
+.srcs{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));gap:8px;margin-bottom:12px}
+.srcs button{min-height:44px;border-radius:12px;border:1px solid var(--line);background:transparent;color:var(--ink);font-family:inherit;font-weight:600;font-size:14px;cursor:pointer;padding:0 6px}
+.srcs button.on{background:var(--acc);border-color:var(--acc);color:#1a0d0a}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0}
+.tile{position:relative;aspect-ratio:1;border-radius:12px;border:2px solid transparent;background:#2a2530 center/cover no-repeat;color:var(--ink);cursor:pointer;overflow:hidden;padding:0;font-family:inherit}
+.tile.on{border-color:var(--acc)}
+.tile span{position:absolute;inset:0;display:grid;place-items:center;font-weight:700;font-size:14px}
+.tile small{position:absolute;left:0;right:0;bottom:0;padding:3px 6px;font-size:11px;background:#000a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:left}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/peerjs@1.5.4/dist/peerjs.min.js"></script>
+<script>
+{
+'use strict';
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+const PREFIX = 'handylink-v1-';
+const store = {
+  get(k, d) { try { const v = localStorage.getItem('hl_' + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem('hl_' + k, JSON.stringify(v)); } catch (e) {} },
+  del(k) { try { localStorage.removeItem('hl_' + k); } catch (e) {} }
+};
+
+function show(id) { $$('.screen').forEach(s => { s.hidden = s.id !== id; }); }
+function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove('on'), 2800); }
+const logLines = [];
+function log(msg) {
+  const d = new Date();
+  logLines.push(d.toTimeString().slice(0, 8) + '  ' + msg);
+  if (logLines.length > 40) logLines.shift();
+  const el = $('#log'); if (el) el.textContent = logLines.slice().reverse().join('\n');
+}
+function throttle(fn, ms) {
+  let last = 0, t = null, args = null;
+  return (...a) => {
+    args = a;
+    const run = () => { last = Date.now(); t = null; fn(...args); };
+    const wait = ms - (Date.now() - last);
+    if (wait <= 0) run(); else if (!t) t = setTimeout(run, wait);
+  };
+}
+
+/* ---------------- Handy API (v2 without App ID, v3 with App ID) ---------------- */
+class HandyAPI {
+  constructor(key, appId) {
+    this.key = key.trim(); this.appId = (appId || '').trim(); this.v3 = !!this.appId;
+    this.base = this.v3 ? 'https://www.handyfeeling.com/api/handy-rest/v3/' : 'https://www.handyfeeling.com/api/handy/v2/';
+    this.strokePath = null;
+  }
+  async req(method, path, body, keepalive) {
+    const h = { 'Accept': 'application/json', 'X-Connection-Key': this.key };
+    if (this.v3) h['X-Api-Key'] = this.appId;
+    if (body !== undefined) h['Content-Type'] = 'application/json';
+    const ctrl = new AbortController(); const to = setTimeout(() => ctrl.abort(), 8000);
+    try {
+      const r = await fetch(this.base + path, { method, headers: h, body: body !== undefined ? JSON.stringify(body) : undefined, signal: ctrl.signal, keepalive: !!keepalive });
+      let j = null; try { j = await r.json(); } catch (e) {}
+      const err = j && (j.error || (j.result && j.result.error));
+      if (!r.ok || err) {
+        const m = (err && (err.message || err.name || JSON.stringify(err))) || (j && j.message) || ('HTTP ' + r.status);
+        const e = new Error(m); e.status = r.status; throw e;
+      }
+      return j;
+    } catch (e) {
+      if (e.name === 'AbortError') throw new Error('timed out');
+      throw e;
+    } finally { clearTimeout(to); }
+  }
+  async connected() {
+    const j = await this.req('GET', 'connected');
+    if (!j) return false;
+    if ('connected' in j) return !!j.connected;
+    return !!(j.result && j.result.connected);
+  }
+  setMode(m) { return this.v3 ? this.req('PUT', 'mode2', { mode: m }) : this.req('PUT', 'mode', { mode: m }); }
+  hampStart() { return this.req('PUT', 'hamp/start', this.v3 ? {} : undefined); }
+  hampStop(keepalive) { return this.req('PUT', 'hamp/stop', this.v3 ? {} : undefined, keepalive); }
+  velocity(p) {
+    return this.v3 ? this.req('PUT', 'hamp/velocity', { velocity: +(p / 100).toFixed(3) })
+                   : this.req('PUT', 'hamp/velocity', { velocity: Math.round(p) });
+  }
+  async stroke(min, max) {
+    if (!this.v3) return this.req('PUT', 'slide', { min: Math.round(min), max: Math.round(max) });
+    const body = { min: +(min / 100).toFixed(4), max: +(max / 100).toFixed(4) };
+    if (this.strokePath) return this.req('PUT', this.strokePath, body);
+    try { const r = await this.req('PUT', 'hamp/stroke', body); this.strokePath = 'hamp/stroke'; return r; }
+    catch (e) { const r = await this.req('PUT', 'slider/stroke', body); this.strokePath = 'slider/stroke'; return r; }
+  }
+  moveTo(pos, ms) {
+    return this.v3
+      ? this.req('PUT', 'hdsp/xpt', { xp: +(pos / 100).toFixed(4), t: Math.round(ms), stop_on_target: true, immediate_rsp: true })
+      : this.req('PUT', 'hdsp/xpt', { position: Math.round(pos), duration: Math.round(ms), stopOnTarget: true, immediateResponse: true });
+  }
+}
+
+/* ---------------- Device driver: latest-wins command scheduler ---------------- */
+const dev = {
+  api: null, online: null, busy: false, fails: 0, pauseUntil: 0, lastErr: '',
+  want: { run: false, mode: 'hamp', speed: 20, min: 0, max: 100, pos: 50, posMs: 200, posSeq: 0 },
+  have: { run: false, mode: null, speed: null, min: null, max: null, posSeq: 0 },
+  reset() { Object.assign(this.have, { run: false, mode: null, speed: null, min: null, max: null, posSeq: this.want.posSeq }); this.fails = 0; this.pauseUntil = 0; },
+  next() {
+    const w = this.want, h = this.have, a = this.api;
+    if (!w.run) {
+      if (h.run || h.mode === 'pos') return ['stop', async () => { if (h.mode !== 'hamp') { await a.setMode(0); h.mode = 'hamp'; } await a.hampStop(); h.run = false; }];
+      return null;
+    }
+    if (h.mode !== w.mode) return ['mode', async () => { const m = w.mode; await a.setMode(m === 'hamp' ? 0 : 2); h.mode = m; h.run = false; h.speed = null; h.min = null; h.max = null; }];
+    if (w.mode === 'hamp') {
+      if (h.min !== w.min || h.max !== w.max) { const mn = w.min, mx = w.max; return ['stroke', async () => { await a.stroke(mn, mx); h.min = mn; h.max = mx; }]; }
+      if (!h.run) return ['start', async () => { await a.hampStart(); h.run = true; h.speed = null; }];
+      if (h.speed == null || Math.abs(h.speed - w.speed) >= 1) { const s = w.speed; return ['speed', async () => { await a.velocity(s); h.speed = s; }]; }
+      return null;
+    }
+    if (h.posSeq !== w.posSeq) { const seq = w.posSeq, p = w.pos, ms = w.posMs; return ['move', async () => { await a.moveTo(p, ms); h.posSeq = seq; h.run = true; }]; }
+    return null;
+  },
+  async tick() {
+    if (!this.api || this.busy || Date.now() < this.pauseUntil) return;
+    const job = this.next(); if (!job) return;
+    this.busy = true;
+    try { await job[1](); if (this.fails) log('Handy: OK again'); this.fails = 0; this.lastErr = ''; }
+    catch (e) {
+      this.fails++; this.lastErr = job[0] + ': ' + (e.message || e);
+      log('Handy ' + this.lastErr);
+      this.pauseUntil = Date.now() + Math.min(4000, 250 * this.fails);
+      const h = this.have, w = this.want;
+      if (job[0] === 'speed' || job[0] === 'start') h.run = false;
+      if (job[0] === 'mode') h.mode = null;
+      if (job[0] === 'move') h.posSeq = w.posSeq;
+      if (job[0] === 'stroke') { h.min = w.min; h.max = w.max; }
+      if (e.status === 401 || e.status === 403) toast('Handy refused the request. Check the key / Application ID.');
+    } finally { this.busy = false; }
+  },
+  panic() {
+    this.want.run = false;
+    const a = this.api; if (!a) return;
+    a.hampStop().catch(() => {});
+    if (this.have.mode === 'pos') a.setMode(0).then(() => a.hampStop()).catch(() => {});
+  }
+};
+setInterval(() => dev.tick(), 80);
+
+/* ---------------- Shared control state ---------------- */
+const PATTERNS = [['steady', 'Steady'], ['pulse', 'Pulse'], ['wave', 'Wave'], ['climb', 'Climb'], ['tease', 'Tease'], ['random', 'Random']];
+const ctl = { run: false, intensity: 40, pattern: 'steady', min: 0, max: 100, mode: 'hamp' };
+const lim = { maxSpeed: 70, floor: 0, ceil: 100, allow: true, autostop: true };
+let partnerName = '', guestName = '', guestRec = false;
+let role = null, peer = null, conn = null, call = null, roomCode = '';
+let patternT0 = Date.now(), lvlNow = 0, lastRx = 0, partnerSeen = false, remoteAllow = true, remoteHandy = null, lost = false;
+const rnd = { v: 1, next: 0 };
+const editing = {};
+
+function patternLevel(p, t) {
+  switch (p) {
+    case 'pulse': return (Math.floor(t / 1.2) % 2) ? 0.35 : 1;
+    case 'wave': return 0.55 + 0.45 * Math.sin(t * 2 * Math.PI / 7);
+    case 'climb': return Math.min(1, 0.25 + t / 50);
+    case 'tease': { const s = 0.5 + 0.5 * Math.sin(t * 2 * Math.PI / 9); return 0.15 + 0.7 * s * s; }
+    case 'random': if (t >= rnd.next) { rnd.v = 0.3 + Math.random() * 0.7; rnd.next = t + 2 + Math.random() * 2.5; } return rnd.v;
+    default: return 1;
+  }
+}
+
+function send(m) { if (conn && conn.open) { try { conn.send(m); } catch (e) {} } }
+function broadcast() {
+  if (role !== 'host') return;
+  send({ t: 'state', ctl: Object.assign({}, ctl), allow: lim.allow, handy: dev.online, lvl: lvlNow, cam: media.src !== 'off', src: media.src, rec: rec.on && rec.consent });
+}
+const broadcastSoon = throttle(broadcast, 120);
+
+function hostPatch(p) {
+  const prevPattern = ctl.pattern;
+  if ('run' in p) ctl.run = !!p.run;
+  if ('intensity' in p) ctl.intensity = clamp(Math.round(+p.intensity || 0), 0, 100);
+  if ('pattern' in p && PATTERNS.some(x => x[0] === p.pattern)) ctl.pattern = p.pattern;
+  if ('mode' in p && (p.mode === 'hamp' || p.mode === 'pos')) ctl.mode = p.mode;
+  if ('min' in p) ctl.min = clamp(Math.round(+p.min || 0), 0, 95);
+  if ('max' in p) ctl.max = clamp(Math.round(+p.max || 0), 5, 100);
+  if (ctl.max - ctl.min < 5) { if ('min' in p) ctl.max = Math.min(100, ctl.min + 5); else ctl.min = Math.max(0, ctl.max - 5); }
+  if (ctl.pattern !== prevPattern) { patternT0 = Date.now(); rnd.next = 0; }
+  if (p.run === false) dev.panic();
+  hostLoop(); broadcastSoon(); render();
+}
+function hostPos(p, ms) {
+  if (!isFinite(p)) return;
+  if (ctl.mode !== 'pos' || !ctl.run) { ctl.mode = 'pos'; ctl.run = true; broadcastSoon(); render(); }
+  const inner = ctl.min + clamp(p, 0, 100) / 100 * (ctl.max - ctl.min);
+  dev.want.pos = lim.floor + inner / 100 * (lim.ceil - lim.floor);
+  dev.want.posMs = clamp(ms || 200, 100, 1000);
+  dev.want.posSeq++;
+  dev.want.mode = 'pos'; dev.want.run = true;
+}
+function hostLoop() {
+  if (role !== 'host') return;
+  const t = (Date.now() - patternT0) / 1000;
+  const lvl = ctl.mode === 'hamp' ? patternLevel(ctl.pattern, t) * ctl.intensity : 0;
+  lvlNow = ctl.run ? Math.round(ctl.mode === 'hamp' ? lvl : 100) : 0;
+  const span = lim.ceil - lim.floor, w = dev.want;
+  w.min = Math.round(lim.floor + ctl.min / 100 * span);
+  w.max = Math.round(lim.floor + ctl.max / 100 * span);
+  w.mode = ctl.mode; w.run = ctl.run;
+  w.speed = clamp(Math.round(lvl / 100 * lim.maxSpeed), 1, lim.maxSpeed);
+  $('#meter').style.width = lvlNow + '%';
+}
+setInterval(hostLoop, 200);
+
+/* local control changes (from this phone's sheet) */
+function local(p) {
+  if (role === 'host') { hostPatch(p); return; }
+  if (!remoteAllow) { toast('The host paused your controls'); render(); return; }
+  Object.assign(ctl, p);
+  send({ t: 'ctl', patch: p });
+  render();
+}
+function stopNow() {
+  ctl.run = false;
+  if (role === 'host') hostPatch({ run: false });
+  else { send({ t: 'stop' }); render(); }
+}
+
+/* ---------------- UI rendering ---------------- */
+$('#patterns').innerHTML = PATTERNS.map(([id, name]) => `<button data-p="${id}">${name}</button>`).join('');
+function isEditing(id) { return (editing[id] || 0) > Date.now(); }
+function setRange(id, v, outId, suffix) {
+  if (!isEditing(id)) $(id).value = v;
+  if (outId) $(outId).textContent = (isEditing(id) ? $(id).value : v) + (suffix || '%');
+}
+function render() {
+  const rb = $('#runBtn');
+  rb.textContent = ctl.run ? 'STOP' : 'Start';
+  rb.classList.toggle('going', ctl.run);
+  setRange('#intensity', ctl.intensity, '#intOut');
+  setRange('#sMax', ctl.max, '#maxOut');
+  setRange('#sMin', ctl.min, '#minOut');
+  $$('#patterns button').forEach(b => b.classList.toggle('on', b.dataset.p === ctl.pattern));
+  $$('.tabs button').forEach(b => b.classList.toggle('on', b.dataset.mode === ctl.mode));
+  $('#pHamp').hidden = ctl.mode !== 'hamp';
+  $('#pPos').hidden = ctl.mode !== 'pos';
+  $('#sheet').classList.toggle('locked', role === 'guest' && !remoteAllow);
+  $('#hostBox').hidden = role !== 'host';
+  if (role === 'host') {
+    $('#sAllow').checked = lim.allow;
+    $$('#recLayout button').forEach(b => b.classList.toggle('on', b.dataset.l === rec.layout));
+    $('#recChat').checked = rec.chat;
+    setRange('#sMaxSp', lim.maxSpeed, '#sMaxSpOut');
+  }
+  renderStatus();
+}
+function setPill(id, cls, text) { const p = $(id); p.className = 'pill' + (cls ? ' ' + cls : ''); p.lastElementChild.textContent = text; }
+function renderStatus() {
+  const connected = conn && conn.open && !lost;
+  if (role === 'host') {
+    const pn = partnerName || 'Partner';
+    setPill('#pPeer', connected && !partnerBg ? 'ok' : (partnerSeen ? 'bad' : ''), partnerBg ? pn + ' is in another app' : connected ? pn : (partnerSeen ? pn + ' disconnected' : 'Waiting for partner'));
+    const on = dev.online;
+    setPill('#pHandy', on ? (dev.lastErr ? 'bad' : 'ok') : (on === false ? 'bad' : ''), on ? (dev.lastErr ? 'Handy: command error' : 'Handy online') : (on === false ? 'Handy offline' : 'Checking Handy…'));
+    $('#invite').hidden = connected;
+    $('#emptyMsg').textContent = connected ? pn + "'s camera is off. You'll see it here when they turn it on or show something." : 'Waiting for partner…';
+  } else if (role === 'guest') {
+    setPill('#pPeer', connected ? 'ok' : (partnerSeen ? 'bad' : ''), connected ? 'Connected to host' : (partnerSeen ? 'Connection lost' : 'Connecting…'));
+    setPill('#pHandy', remoteHandy ? 'ok' : (remoteHandy === false ? 'bad' : ''), remoteHandy ? 'Their Handy is online' : (remoteHandy === false ? 'Their Handy is offline' : 'Handy'));
+    $('#invite').hidden = true;
+    $('#rejoin').hidden = connected;
+    if (!connected) $('#emptyMsg').textContent = partnerSeen ? 'Connection lost.' : 'Connecting to the room…';
+    else $('#emptyMsg').textContent = "The host's camera is off. You're in control.";
+  }
+}
+
+/* sheet controls */
+$('#sheetToggle').onclick = () => { const c = $('#sheet').classList.toggle('compact'); $('#moreHint').hidden = !c; };
+$('#runBtn').onclick = () => { if (ctl.run) stopNow(); else local({ run: true }); };
+const sendIntensity = throttle(v => local({ intensity: v }), 70);
+$('#intensity').addEventListener('input', e => { editing['#intensity'] = Date.now() + 800; $('#intOut').textContent = e.target.value + '%'; sendIntensity(+e.target.value); });
+const sendMax = throttle(v => local({ max: v }), 90);
+const sendMin = throttle(v => local({ min: v }), 90);
+$('#sMax').addEventListener('input', e => { editing['#sMax'] = Date.now() + 800; let v = +e.target.value; if (v - ctl.min < 5) v = ctl.min + 5; $('#maxOut').textContent = v + '%'; sendMax(v); });
+$('#sMin').addEventListener('input', e => { editing['#sMin'] = Date.now() + 800; let v = +e.target.value; if (ctl.max - v < 5) v = ctl.max - 5; $('#minOut').textContent = v + '%'; sendMin(v); });
+$('#patterns').addEventListener('click', e => { const b = e.target.closest('button'); if (b) local({ pattern: b.dataset.p }); });
+$$('.tabs button').forEach(b => b.onclick = () => local({ mode: b.dataset.mode }));
+$('#sAllow').onchange = e => { lim.allow = e.target.checked; broadcast(); render(); toast(lim.allow ? 'Partner can control' : 'Partner controls paused'); };
+$('#recLayout').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { rec.layout = b.dataset.l; store.set('recLayout', rec.layout); if (rec.on) toast('Layout applies to your next recording'); render(); } });
+$('#recChat').onchange = e => { rec.chat = e.target.checked; store.set('recChat', rec.chat); };
+$('#sMaxSp').addEventListener('input', e => { editing['#sMaxSp'] = Date.now() + 800; lim.maxSpeed = +e.target.value; $('#sMaxSpOut').textContent = lim.maxSpeed + '%'; });
+
+/* touch pad */
+{
+  const pad = $('#pad'), dot = $('#padDot');
+  let active = false, lastSend = 0, pending = null, timer = null;
+  const posFrom = ev => { const r = pad.getBoundingClientRect(); const y = clamp(ev.clientY - r.top, 0, r.height); dot.style.top = (y - 2) + 'px'; return Math.round(100 - y / r.height * 100); };
+  const flush = () => {
+    timer = null; if (pending == null) return;
+    const now = Date.now(); const ms = clamp(now - lastSend, 100, 400); lastSend = now;
+    const p = pending; pending = null;
+    if (role === 'host') hostPos(p, ms);
+    else if (remoteAllow) send({ t: 'pos', p, ms });
+  };
+  const queue = p => { pending = p; if (!timer) { const wait = Math.max(0, 110 - (Date.now() - lastSend)); timer = setTimeout(flush, wait); } };
+  pad.addEventListener('pointerdown', e => { active = true; pad.setPointerCapture(e.pointerId); if (role === 'guest' && !ctl.run) { ctl.run = true; ctl.mode = 'pos'; render(); } queue(posFrom(e)); });
+  pad.addEventListener('pointermove', e => { if (active) queue(posFrom(e)); });
+  const end = () => { active = false; };
+  pad.addEventListener('pointerup', end); pad.addEventListener('pointercancel', end);
+}
+
+/* ---------------- Media (camera / mic / screen / files) ---------------- */
+let ac = null;
+function getAC() { if (!ac) { try { ac = new (window.AudioContext || window.webkitAudioContext)(); } catch (e) {} } if (ac && ac.state === 'suspended') ac.resume().catch(() => {}); return ac; }
+function dummyVideo() {
+  const c = document.createElement('canvas'); c.width = 320; c.height = 240;
+  const g = c.getContext('2d'); g.fillStyle = '#000'; g.fillRect(0, 0, 320, 240);
+  if (!c.captureStream) return null;
+  const t = c.captureStream(2).getVideoTracks()[0];
+  const iv = setInterval(() => { if (t.readyState === 'ended') clearInterval(iv); else g.fillRect(0, 0, 2, 2); }, 500);
+  return t;
+}
+function silentTrack() {
+  const a = getAC(); if (!a || !a.createMediaStreamDestination) return null;
+  const d = a.createMediaStreamDestination(); const o = a.createOscillator(); const gn = a.createGain();
+  gn.gain.value = 0; o.connect(gn); gn.connect(d); o.start();
+  return d.stream.getAudioTracks()[0];
+}
+/* src: 'camera' | 'off' | 'screen' | 'media' */
+const media = { stream: null, v: null, a: null, src: 'off', vReal: false, mic: null, micOn: false, facing: 'user', silent: null, mix: null, screen: null, screenAudio: false };
+async function initMedia(cam, mic) {
+  let v = null, a = null;
+  if ((cam || mic) && navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+    try {
+      const s = await navigator.mediaDevices.getUserMedia({
+        video: cam ? { facingMode: 'user', width: { ideal: 640 }, height: { ideal: 480 } } : false,
+        audio: mic ? { echoCancellation: true, noiseSuppression: true } : false
+      });
+      v = s.getVideoTracks()[0] || null; a = s.getAudioTracks()[0] || null;
+    } catch (e) { toast('Camera/mic not allowed, continuing without them'); log('Media: ' + e.name); }
+  } else if (cam || mic) { toast('This browser cannot use the camera here (needs https)'); }
+  media.mic = a; media.micOn = !!a; media.facing = 'user';
+  media.src = v ? 'camera' : 'off'; media.vReal = !!v;
+  media.mix = null; media.screen = null; media.screenAudio = false;
+  media.silent = a ? null : silentTrack();
+  media.v = v || dummyVideo(); media.a = a || media.silent;
+  media.stream = new MediaStream([media.v, media.a].filter(Boolean));
+  showSelf(); renderMediaBtns();
+}
+function showSelf() {
+  const el = $('#self');
+  el.hidden = media.src === 'off';
+  el.classList.toggle('mirror', media.src === 'camera' && media.facing === 'user');
+  if (media.v) { el.srcObject = new MediaStream([media.v]); el.play().catch(() => {}); }
+}
+async function swapTrack(kind, t) {
+  if (!t) { if (kind === 'video' && media.v && media.src === 'off') media.v.enabled = false; return; }
+  const old = kind === 'video' ? media.v : media.a;
+  if (old === t) return;
+  if (kind === 'video') media.v = t; else media.a = t;
+  if (old) media.stream.removeTrack(old);
+  media.stream.addTrack(t);
+  const pc = call && call.peerConnection;
+  if (pc) { const s = pc.getSenders().find(x => x.track && x.track.kind === kind); if (s) { try { await s.replaceTrack(t); } catch (e) { log('replaceTrack: ' + e.message); } } }
+  if (kind === 'video' && old) old.stop();   // audio tracks (mic / mix) are reused, never stopped here
+  showSelf();
+  if (kind === 'audio') recWireAudio();
+}
+/* audio: mic directly, or a mix of mic + shown media / screen audio */
+function ensureMix() {
+  if (media.mix) return media.mix;
+  const a = getAC(); media.mix = { dest: a.createMediaStreamDestination(), micSrc: null };
+  mixMic(); return media.mix;
+}
+function mixMic() {
+  const m = media.mix; if (!m) return;
+  try { m.micSrc && m.micSrc.disconnect(); } catch (e) {}
+  m.micSrc = null;
+  if (media.mic && media.mic.readyState === 'live') { try { m.micSrc = getAC().createMediaStreamSource(new MediaStream([media.mic])); m.micSrc.connect(m.dest); } catch (e) { log('Mix mic: ' + e.message); } }
+}
+async function applyAudio() {
+  const useMix = media.src === 'media' || (media.src === 'screen' && media.screenAudio);
+  let t = useMix ? ensureMix().dest.stream.getAudioTracks()[0] : (media.mic || media.silent || (media.silent = silentTrack()));
+  if (t && t !== media.a) await swapTrack('audio', t);
+}
+async function setSource(src) {
+  if (src === media.src) { renderMediaPanel(); return; }
+  if (src === 'screen' && !(navigator.mediaDevices && navigator.mediaDevices.getDisplayMedia)) { toast('Screen sharing only works from a computer browser (Chrome, Edge, Firefox, Safari on Mac).'); return; }
+  let next = null, screen = null;
+  try {
+    if (src === 'camera') {
+      const s = await navigator.mediaDevices.getUserMedia({ video: { facingMode: media.facing, width: { ideal: 640 }, height: { ideal: 480 } } });
+      next = s.getVideoTracks()[0];
+    } else if (src === 'screen') {
+      const s = await navigator.mediaDevices.getDisplayMedia({ video: { frameRate: 30 }, audio: true });
+      next = s.getVideoTracks()[0]; screen = s;
+    } else if (src === 'media') next = showCanvasTrack();
+    else next = dummyVideo();
+  } catch (e) { toast(src === 'camera' ? 'Camera unavailable' : src === 'screen' ? 'Screen share cancelled' : 'Could not switch'); log('Source: ' + (e.name || e.message)); return; }
+  if (media.src === 'screen') stopScreen();
+  if (media.src === 'media') stopShow();
+  media.src = src; media.vReal = src === 'camera';
+  if (screen) {
+    media.screen = { stream: screen, node: null };
+    const at = screen.getAudioTracks()[0];
+    media.screenAudio = !!at;
+    if (at) { try { media.screen.node = getAC().createMediaStreamSource(new MediaStream([at])); media.screen.node.connect(ensureMix().dest); } catch (e) { media.screenAudio = false; } }
+    next.addEventListener('ended', () => { if (media.src === 'screen') setSource('off'); });
+  }
+  await swapTrack('video', next);
+  await applyAudio();
+  renderMediaBtns(); sendCam(); renderMediaPanel();
+  if (src !== 'media') send({ t: 'showing', id: null });
+}
+function stopScreen() {
+  const s = media.screen; if (!s) return;
+  try { s.node && s.node.disconnect(); } catch (e) {}
+  s.stream.getTracks().forEach(t => t.stop());
+  media.screen = null; media.screenAudio = false;
+}
+function renderMediaBtns() {
+  $('#bMic').classList.toggle('off', !media.micOn);
+  $('#bCam').classList.toggle('off', media.src !== 'camera');
+  $('#bFlip').hidden = media.src !== 'camera';
+  $('#bShow').classList.toggle('on', media.src === 'media' || media.src === 'screen');
+}
+function sendCam() { send({ t: 'cam', cam: media.src !== 'off', src: media.src }); }
+$('#bCam').onclick = () => setSource(media.src === 'camera' ? 'off' : 'camera');
+$('#bFlip').onclick = async () => {
+  if (media.src !== 'camera') return;
+  media.facing = media.facing === 'user' ? 'environment' : 'user';
+  try { const s = await navigator.mediaDevices.getUserMedia({ video: { facingMode: media.facing, width: { ideal: 640 }, height: { ideal: 480 } } }); await swapTrack('video', s.getVideoTracks()[0]); }
+  catch (e) { toast('Could not flip the camera'); }
+  renderMediaBtns();
+};
+$('#bMic').onclick = async () => {
+  if (!media.mic) {
+    try {
+      const s = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } });
+      media.mic = s.getAudioTracks()[0]; media.micOn = true; mixMic();
+      if (media.a === media.silent) await swapTrack('audio', media.mic); else recWireAudio();
+    } catch (e) { toast('Mic unavailable'); }
+  } else { media.micOn = !media.micOn; media.mic.enabled = media.micOn; }
+  renderMediaBtns();
+};
+function playRemote() {
+  const v = $('#remote'); v.muted = false;
+  const p = v.play(); if (p && p.catch) p.catch(() => { $('#tapPlay').hidden = false; });
+}
+$('#tapPlay').onclick = () => { $('#tapPlay').hidden = true; getAC(); playRemote(); };
+
+/* ---------------- Showing photos & videos (partner's phone) ---------------- */
+const gal = { cv: null, g: null, iv: null, items: [], cur: null, allowSave: true, lastDraw: 0, seq: 0 };
+function showCanvasTrack() {
+  if (!gal.cv) { gal.cv = document.createElement('canvas'); gal.cv.width = 720; gal.cv.height = 1280; gal.g = gal.cv.getContext('2d'); }
+  if (!gal.cv.captureStream) throw new Error('no captureStream');
+  const t = gal.cv.captureStream(30).getVideoTracks()[0];
+  clearInterval(gal.iv); gal.iv = setInterval(drawShow, 1000 / 30); gal.lastDraw = 0; drawShow();
+  return t;
+}
+function drawShow() {
+  const g = gal.g, cv = gal.cv, it = gal.cur;
+  if (!it) {
+    if (Date.now() - gal.lastDraw < 500) return;
+    gal.lastDraw = Date.now();
+    g.fillStyle = '#0f0d12'; g.fillRect(0, 0, cv.width, cv.height);
+    g.fillStyle = '#a69da9'; g.font = '600 32px system-ui,sans-serif'; g.textAlign = 'center';
+    g.fillText('Choosing something to show…', cv.width / 2, cv.height / 2);
+    return;
+  }
+  if (it.type === 'image' && Date.now() - gal.lastDraw < 400) return;
+  const el = it.el, w = it.type === 'image' ? el.naturalWidth : el.videoWidth, h = it.type === 'image' ? el.naturalHeight : el.videoHeight;
+  if (!w || !h) return;
+  const sc = Math.min(1, 1280 / Math.max(w, h)), cw = Math.round(w * sc / 2) * 2, ch = Math.round(h * sc / 2) * 2;
+  if (cv.width !== cw || cv.height !== ch) { cv.width = cw; cv.height = ch; }
+  g.drawImage(el, 0, 0, cw, ch); gal.lastDraw = Date.now();
+}
+function stopShow() {
+  clearInterval(gal.iv); gal.iv = null;
+  if (gal.cur && gal.cur.type === 'video') gal.cur.el.pause();
+  gal.cur = null;
+}
+function addFiles(list) {
+  const stash = $('#mediaStash');
+  let first = null;
+  for (const file of list) {
+    const type = file.type.startsWith('video') ? 'video' : file.type.startsWith('image') ? 'image' : null;
+    if (!type) continue;
+    const url = URL.createObjectURL(file);
+    let el;
+    if (type === 'image') { el = new Image(); el.decoding = 'async'; el.src = url; }
+    else { el = document.createElement('video'); el.src = url; el.loop = true; el.preload = 'auto'; el.playsInline = true; el.setAttribute('playsinline', ''); }
+    stash.appendChild(el);
+    const it = { id: 'm' + (++gal.seq) + '-' + Date.now().toString(36), file, name: file.name || (type + '-' + gal.seq), type, url, el, node: null };
+    gal.items.push(it); if (!first) first = it;
+  }
+  renderMediaPanel();
+  return first;
+}
+async function showItem(it) {
+  if (gal.cur && gal.cur !== it && gal.cur.type === 'video') gal.cur.el.pause();
+  getAC();
+  if (it.type === 'video') { const p = it.el.play(); if (p && p.catch) p.catch(() => {}); }  // start inside the tap (iOS)
+  gal.cur = it; gal.lastDraw = 0;
+  if (media.src !== 'media') await setSource('media');
+  if (media.src !== 'media') return;
+  if (it.type === 'video' && !it.node) {
+    try { it.node = getAC().createMediaElementSource(it.el); it.node.connect(ensureMix().dest); it.node.connect(getAC().destination); }
+    catch (e) { log('Video audio: ' + e.message); }
+  }
+  announceShowing(); renderMediaPanel();
+}
+function announceShowing() {
+  const it = gal.cur;
+  if (media.src === 'media' && it) send({ t: 'showing', id: it.id, name: it.name, kind: it.type, size: it.file.size, allow: gal.allowSave });
+  else send({ t: 'showing', id: null, allow: gal.allowSave });
+}
+function renderMediaPanel() {
+  if (!role) return;
+  $('#allowRow').hidden = role !== 'guest';
+  $$('#srcBtns button').forEach(b => b.classList.toggle('on', b.dataset.src === media.src));
+  const grid = $('#mpGrid'); grid.innerHTML = '';
+  for (const it of gal.items) {
+    const b = document.createElement('button');
+    b.className = 'tile' + (gal.cur === it && media.src === 'media' ? ' on' : '');
+    if (it.type === 'image') b.style.backgroundImage = `url("${it.url}")`;
+    else { const s = document.createElement('span'); s.textContent = 'Video'; b.appendChild(s); }
+    const n = document.createElement('small'); n.textContent = it.name; b.appendChild(n);
+    b.onclick = () => showItem(it);
+    grid.appendChild(b);
+  }
+  const vid = media.src === 'media' && gal.cur && gal.cur.type === 'video';
+  $('#mpNow').hidden = !vid;
+  if (vid) { $('#mpPlay').textContent = gal.cur.el.paused ? 'Play' : 'Pause'; $('#mpSound').textContent = gal.cur.el.muted ? 'Sound off' : 'Sound on'; }
+  $('#mpEmpty').hidden = gal.items.length > 0;
+}
+$('#bShow').onclick = () => { $('#chatPanel').hidden = true; $('#mediaPanel').hidden = !$('#mediaPanel').hidden; renderMediaPanel(); };
+$('#mpClose').onclick = () => { $('#mediaPanel').hidden = true; };
+$('#srcBtns').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.src === 'media') { const it = gal.cur || gal.items[gal.items.length - 1]; if (it) showItem(it); else $('#mpFile').click(); }
+  else setSource(b.dataset.src);
+});
+$('#mpAdd').onclick = () => $('#mpFile').click();
+$('#mpFile').onchange = e => { const first = addFiles([...e.target.files]); e.target.value = ''; if (first) showItem(first); };
+$('#mpPlay').onclick = () => { const it = gal.cur; if (!it || it.type !== 'video') return; if (it.el.paused) it.el.play().catch(() => {}); else it.el.pause(); renderMediaPanel(); };
+$('#mpSound').onclick = () => { const it = gal.cur; if (!it || it.type !== 'video') return; it.el.muted = !it.el.muted; renderMediaPanel(); };
+$('#mpAllow').onchange = e => { gal.allowSave = e.target.checked; send({ t: 'allowsave', on: gal.allowSave }); toast(gal.allowSave ? 'The host can save what you show' : 'Saving turned off'); };
+if (!(navigator.mediaDevices && navigator.mediaDevices.getDisplayMedia)) $('#srcScreen').hidden = true;
+
+/* send an original file to the host over a separate data channel */
+let fileConn = null, sendChain = Promise.resolve();
+function sendFile(it) {
+  sendChain = sendChain.then(async () => {
+    const fc = fileConn; if (!fc || !fc.open) { toast('File channel not ready, try again'); return; }
+    fc.send({ t: 'fbegin', id: it.id, name: it.name, type: it.file.type, size: it.file.size });
+    const CH = 48 * 1024;
+    for (let off = 0; off < it.file.size; off += CH) {
+      const buf = await it.file.slice(off, off + CH).arrayBuffer();
+      while (fc.dataChannel && fc.dataChannel.bufferedAmount > 1000000) { await new Promise(r => setTimeout(r, 40)); if (!fc.open) return; }
+      if (!fc.open) return;
+      fc.send({ t: 'fchunk', id: it.id, data: buf });
+    }
+    fc.send({ t: 'fend', id: it.id });
+  }).catch(e => log('Send file: ' + e.message));
+}
+
+/* ---------------- Saving what the partner shows (host phone) ---------------- */
+const saved = [];       // { id, name, type, size, got, chunks, blob, status, exported }
+let partnerShowing = null, partnerAllowSave = true;
+function onFileData(m) {
+  if (!m || typeof m !== 'object') return;
+  const s = saved.find(x => x.id === m.id); if (!s) return;
+  if (m.t === 'fbegin') { s.name = String(m.name || s.name).replace(/[\\/:*?"<>|]/g, '_').slice(0, 120); s.type = String(m.type || ''); s.size = +m.size || s.size; s.chunks = []; s.got = 0; s.status = 'receiving'; }
+  else if (m.t === 'fchunk' && s.chunks) { const d = m.data instanceof ArrayBuffer ? m.data : (m.data && m.data.buffer) || m.data; s.chunks.push(d); s.got += d.byteLength || 0; }
+  else if (m.t === 'fend' && s.chunks) { s.blob = new Blob(s.chunks, { type: s.type }); s.chunks = null; s.status = 'ready'; toast('Saved ' + s.name); }
+  renderSaveBtn(); renderSaved();
+}
+const renderSavedSoon = throttle(() => { renderSaveBtn(); renderSaved(); }, 300);
+function requestSave() {
+  const p = partnerShowing; if (!p) return;
+  if (!partnerAllowSave) { toast((partnerName || 'Your partner') + ' turned off saving'); return; }
+  if (saved.some(x => x.id === p.id && x.status !== 'failed')) { toast('Already saved'); return; }
+  saved.push({ id: p.id, name: p.name, type: '', size: p.size, got: 0, chunks: null, blob: null, status: 'asking', exported: false });
+  send({ t: 'savereq', id: p.id });
+  renderSaveBtn(); renderSaved();
+}
+function renderSaveBtn() {
+  const b = $('#saveShown');
+  const p = partnerShowing;
+  b.hidden = !(role === 'host' && p && partnerLive());
+  if (b.hidden) return;
+  const s = saved.find(x => x.id === p.id && x.status !== 'failed');
+  const kind = p.kind === 'video' ? 'video' : 'photo';
+  if (!partnerAllowSave) b.textContent = 'Saving is off';
+  else if (!s) b.textContent = 'Save this ' + kind;
+  else if (s.status === 'ready') b.textContent = 'Saved';
+  else b.textContent = 'Saving ' + (s.size ? Math.round(s.got / s.size * 100) : 0) + '%';
+}
+$('#saveShown').onclick = requestSave;
+function renderSaved() {
+  const box = $('#savedList'); if (!box) return;
+  box.innerHTML = '';
+  if (!saved.length) return;
+  const h = document.createElement('div'); h.className = 'lab note'; h.style.marginTop = '12px'; h.textContent = 'Saved from your partner'; box.appendChild(h);
+  saved.forEach(s => {
+    const row = document.createElement('div'); row.className = 'recItem';
+    const t = document.createElement('span');
+    t.textContent = s.name + ' · ' + (s.status === 'ready' ? mb(s.blob.size) + (s.exported ? ' · on phone' : '') : s.status === 'failed' ? 'failed' : 'receiving ' + (s.size ? Math.round(s.got / s.size * 100) : 0) + '%');
+    t.style.overflow = 'hidden'; t.style.textOverflow = 'ellipsis'; t.style.whiteSpace = 'nowrap';
+    row.appendChild(t);
+    if (s.status === 'ready') { const b = document.createElement('button'); b.className = 'btn sm'; b.textContent = 'Save'; b.onclick = () => exportFiles([s]); row.appendChild(b); }
+    box.appendChild(row);
+  });
+}
+/* everything from this session: partner media + recordings */
+function sessionFiles() {
+  return [
+    ...saved.filter(s => s.status === 'ready').map(s => ({ ref: s, name: s.name, blob: s.blob })),
+    ...recordings.map(r => ({ ref: r, name: r.name, blob: r.blob }))
+  ];
+}
+function unsavedCount() { return saved.filter(s => s.status === 'ready' && !s.exported).length + recordings.filter(r => !r.saved).length; }
+function markDone(list) { for (const f of list) { if ('exported' in f.ref) f.ref.exported = true; else f.ref.saved = true; } renderSaved(); renderRecList(); }
+function exportFiles(refs) {
+  const list = refs ? refs.map(s => ({ ref: s, name: s.name, blob: s.blob })) : sessionFiles();
+  if (!list.length) { toast('Nothing to save yet'); return; }
+  const files = list.map(f => new File([f.blob], f.name, { type: f.blob.type || 'application/octet-stream' }));
+  if (navigator.canShare && navigator.share) {
+    let ok = false; try { ok = navigator.canShare({ files }); } catch (e) {}
+    if (ok) { navigator.share({ files }).then(() => markDone(list)).catch(e => { if (e.name !== 'AbortError') zipDownload(list); }); return; }
+  }
+  if (list.length === 1) { downloadBlob(list[0].blob, list[0].name); markDone(list); return; }
+  zipDownload(list);
+}
+async function zipDownload(list) {
+  toast('Packing ' + list.length + ' files…');
+  const used = new Set();
+  const entries = [];
+  for (const f of list) {
+    let n = f.name, i = 1; while (used.has(n)) { const dot = f.name.lastIndexOf('.'); n = dot > 0 ? f.name.slice(0, dot) + '-' + (++i) + f.name.slice(dot) : f.name + '-' + (++i); }
+    used.add(n); entries.push({ name: n, data: new Uint8Array(await f.blob.arrayBuffer()) });
+  }
+  const d = new Date(), p = n => String(n).padStart(2, '0');
+  downloadBlob(makeZip(entries), `handy-link-${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}.zip`);
+  markDone(list);
+}
+function downloadBlob(blob, name) {
+  const u = URL.createObjectURL(blob); const el = document.createElement('a'); el.href = u; el.download = name;
+  document.body.appendChild(el); el.click(); el.remove(); setTimeout(() => URL.revokeObjectURL(u), 120000);
+}
+const CRC_T = (() => { const t = new Uint32Array(256); for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
+function crc32(u8) { let c = 0xFFFFFFFF; for (let i = 0; i < u8.length; i++) c = CRC_T[(c ^ u8[i]) & 0xFF] ^ (c >>> 8); return (c ^ 0xFFFFFFFF) >>> 0; }
+function makeZip(files) {   /* stored (no compression) zip; photos and videos are already compressed */
+  const enc = new TextEncoder(), parts = [], central = []; let off = 0;
+  for (const f of files) {
+    const nm = enc.encode(f.name), crc = crc32(f.data), sz = f.data.length;
+    const lh = new DataView(new ArrayBuffer(30));
+    lh.setUint32(0, 0x04034b50, true); lh.setUint16(4, 20, true); lh.setUint16(6, 0x0800, true); lh.setUint16(12, 0x21, true);
+    lh.setUint32(14, crc, true); lh.setUint32(18, sz, true); lh.setUint32(22, sz, true); lh.setUint16(26, nm.length, true);
+    parts.push(lh.buffer, nm, f.data);
+    const ch = new DataView(new ArrayBuffer(46));
+    ch.setUint32(0, 0x02014b50, true); ch.setUint16(4, 20, true); ch.setUint16(6, 20, true); ch.setUint16(8, 0x0800, true); ch.setUint16(14, 0x21, true);
+    ch.setUint32(16, crc, true); ch.setUint32(20, sz, true); ch.setUint32(24, sz, true); ch.setUint16(28, nm.length, true); ch.setUint32(42, off, true);
+    central.push(ch.buffer, nm);
+    off += 30 + nm.length + sz;
+  }
+  const cdSize = central.reduce((a, b) => a + b.byteLength, 0);
+  const end = new DataView(new ArrayBuffer(22));
+  end.setUint32(0, 0x06054b50, true); end.setUint16(8, files.length, true); end.setUint16(10, files.length, true); end.setUint32(12, cdSize, true); end.setUint32(16, off, true);
+  return new Blob([...parts, ...central, end.buffer], { type: 'application/zip' });
+}
+$('#saveAll').onclick = () => exportFiles(null);
+
+/* remote camera state → placeholder instead of a black screen */
+let remoteCam = true, remoteSrc = 'camera', partnerBg = false;
+function updateRemoteView() {
+  const has = !!$('#remote').srcObject;
+  const connected = conn && conn.open && !lost;
+  $('#remoteEmpty').hidden = has && connected && remoteCam !== false;
+}
+
+/* ---------------- Wake lock ---------------- */
+let wake = null;
+async function keepAwake() { try { if ('wakeLock' in navigator && document.visibilityState === 'visible') wake = await navigator.wakeLock.request('screen'); } catch (e) {} }
+document.addEventListener('visibilitychange', () => { if (role && document.visibilityState === 'visible') keepAwake(); });
+
+/* ---------------- Peer connection ---------------- */
+function makeCode() { const al = 'abcdefghjkmnpqrstuvwxyz23456789'; let s = ''; const r = crypto.getRandomValues(new Uint32Array(6)); for (const n of r) s += al[n % al.length]; return s; }
+function peerOK() { if (typeof Peer === 'undefined') { toast('Could not load the call library. Check your connection.'); return false; } return true; }
+
+function wireCall(k) {
+  k.on('stream', s => { const v = $('#remote'); if (v.srcObject !== s) { v.srcObject = s; } updateRemoteView(); playRemote(); recWireAudio(); });
+  k.on('close', () => { if (call === k) { $('#remote').srcObject = null; updateRemoteView(); } });
+  k.on('error', e => log('Call: ' + (e.type || e.message)));
+}
+function attachConn(c) {
+  conn = c;
+  c.on('open', () => {
+    if (conn !== c) return;
+    partnerSeen = true; lost = false; lastRx = Date.now();
+    if (role === 'host') { toast('Partner joined'); broadcast(); }
+    else { toast('Connected'); send({ t: 'hello', name: guestName }); announceShowing(); }
+    sendCam(); updateRemoteView();
+    render();
+  });
+  c.on('data', m => { if (conn === c) onData(m); });
+  c.on('close', () => { if (conn === c) connLost(); });
+  c.on('error', e => log('Data: ' + (e.type || e.message)));
+}
+function connLost() {
+  if (lost) return;
+  lost = true;
+  if (role === 'host' && lim.autostop && ctl.run && !partnerBg) { hostPatch({ run: false }); toast('Partner disconnected, Handy stopped'); }
+  if (role === 'host' && partnerBg) toast((partnerName || 'Partner') + "'s connection dropped while in another app. Waiting for them to come back.");
+  if (role === 'guest') { updateRemoteView(); scheduleRejoin(1500); if (modalKind === 'consent') closeModal(); guestRec = false; renderRec(); }
+  if (role === 'host') {
+    rec.asking = false; if (rec.consent) { rec.consent = false; recWireAudio(); }
+    partnerShowing = null; saved.forEach(x => { if (x.status !== 'ready') x.status = 'failed'; });
+    renderSaveBtn(); renderSaved(); updateRemoteView();
+  }
+  render();
+}
+function onData(m) {
+  if (!m || typeof m !== 'object') return;
+  lastRx = Date.now();
+  if (lost) { lost = false; render(); updateRemoteView(); }
+  if ('cam' in m && typeof m.cam === 'boolean' && m.cam !== remoteCam) { remoteCam = m.cam; updateRemoteView(); renderStatus(); }
+  if (typeof m.src === 'string' && m.src !== remoteSrc) { remoteSrc = m.src; $('#remote').classList.toggle('fit', remoteSrc === 'media' || remoteSrc === 'screen'); }
+  if (m.t === 'bg') { if (role === 'host') { partnerBg = !!m.on; if (partnerBg) toast((partnerName || 'Partner') + ' switched to another app. The Handy keeps its current setting.'); renderStatus(); } return; }
+  if (m.t === 'chat') { const tx = String(m.text || '').slice(0, 500); if (tx) addChat(tx, false, role === 'host' ? (partnerName || 'Partner') : 'Host'); return; }
+  if (role === 'host') {
+    if (m.t === 'stop') { hostPatch({ run: false }); return; }
+    if (m.t === 'showing') {
+      partnerAllowSave = m.allow !== false;
+      partnerShowing = m.id ? { id: String(m.id), name: String(m.name || 'file').slice(0, 120), kind: m.kind === 'video' ? 'video' : 'image', size: +m.size || 0 } : null;
+      renderSaveBtn(); return;
+    }
+    if (m.t === 'allowsave') { partnerAllowSave = !!m.on; renderSaveBtn(); return; }
+    if (m.t === 'savedeny') { const x = saved.find(y => y.id === m.id && y.status !== 'ready'); if (x) x.status = 'failed'; toast((partnerName || 'Your partner') + ' has saving turned off'); renderSaveBtn(); renderSaved(); return; }
+    if (m.t === 'hello') { partnerBg = false; partnerName = String(m.name || '').trim().slice(0, 24); renderStatus(); if (rec.on) askConsent(); return; }
+    if (m.t === 'recans') { onRecAnswer(!!m.ok); return; }
+    if (m.t === 'recstop') { if (rec.on) { recStop(); toast((partnerName || 'Partner') + ' stopped the recording. The part before that is kept.'); } return; }
+    if (m.t === 'ctl' || m.t === 'pos') {
+      if (!lim.allow) { broadcast(); return; }
+      if (m.t === 'ctl') hostPatch(m.patch || {});
+      else hostPos(+m.p, +m.ms);
+    }
+  } else {
+    if (m.t === 'state') {
+      const c = m.ctl || {};
+      for (const k of ['run', 'intensity', 'pattern', 'min', 'max', 'mode']) if (k in c) ctl[k] = c[k];
+      remoteAllow = m.allow !== false; remoteHandy = m.handy; lvlNow = +m.lvl || 0;
+      if (guestRec !== !!m.rec) { guestRec = !!m.rec; renderRec(); }
+      $('#meter').style.width = clamp(lvlNow, 0, 100) + '%';
+      render();
+    } else if (m.t === 'busy') { toast('Someone is already in this room'); }
+    else if (m.t === 'recask') {
+      modalKind = 'consent';
+      modal('The host wants to record', 'This records the call (video, audio and chat of both of you) on their phone. While it runs you\'ll see a red REC badge, and you can tap it to stop the recording at any time.', [
+        { label: 'Decline', fn: () => send({ t: 'recans', ok: false }) },
+        { label: 'Allow', cls: 'pri', fn: () => send({ t: 'recans', ok: true }) }
+      ]);
+    } else if (m.t === 'savereq') {
+      const it = gal.items.find(x => x.id === m.id);
+      if (!it || !gal.allowSave) { send({ t: 'savedeny', id: m.id }); return; }
+      toast('The host saved ' + it.name);
+      sendFile(it);
+    } else if (m.t === 'recoff') { if (modalKind === 'consent') closeModal(); }
+  }
+}
+
+function startHostPeer() {
+  if (!peerOK()) return;
+  roomCode = makeCode();
+  peer = new Peer(PREFIX + roomCode, { debug: 1 });
+  peer.on('open', () => {
+    const url = location.origin + location.pathname + '?room=' + roomCode;
+    $('#invCode').textContent = roomCode; $('#invLink').textContent = url; $('#invite').hidden = false;
+    log('Room ready: ' + roomCode);
+  });
+  peer.on('connection', c => {
+    if (c.metadata && c.metadata.kind === 'files') {
+      if (fileConn) { try { fileConn.close(); } catch (e) {} }
+      fileConn = c; c.on('data', m => { onFileData(m); renderSavedSoon(); }); c.on('error', e => log('Files: ' + (e.type || e.message)));
+      return;
+    }
+    const cid = c.metadata && c.metadata.cid;
+    if (conn && conn.open && !lost && Date.now() - lastRx < 4500 && !(cid && cid === partnerCid)) {
+      c.on('open', () => { try { c.send({ t: 'busy' }); } catch (e) {} setTimeout(() => c.close(), 400); });
+      return;
+    }
+    const old = conn; conn = null;
+    if (old) { try { old.close(); } catch (e) {} }
+    partnerCid = cid || ''; partnerBg = false;
+    attachConn(c);
+  });
+  peer.on('call', k => {
+    if (call) { try { call.close(); } catch (e) {} }
+    call = k; k.answer(media.stream); wireCall(k);
+  });
+  peer.on('disconnected', () => { setTimeout(() => { if (peer && !peer.destroyed && peer.disconnected) { try { peer.reconnect(); } catch (e) {} } }, 1500); });
+  peer.on('error', e => {
+    log('Peer: ' + e.type);
+    if (e.type === 'unavailable-id') { try { peer.destroy(); } catch (x) {} startHostPeer(); }
+    else if (['network', 'server-error', 'socket-error', 'socket-closed'].includes(e.type)) toast('Connection server hiccup, retrying…');
+  });
+}
+const myCid = Math.random().toString(36).slice(2) + Date.now().toString(36);
+let partnerCid = '', rejoinT = null, rejoinTries = 0;
+function scheduleRejoin(ms) {
+  if (role !== 'guest') return;
+  clearTimeout(rejoinT);
+  rejoinT = setTimeout(() => {
+    if (role !== 'guest' || !lost) { rejoinTries = 0; return; }
+    if (document.visibilityState !== 'visible') return;      // try again when they come back
+    rejoinTries++; $('#emptyMsg').textContent = 'Reconnecting…'; log('Auto-reconnect #' + rejoinTries);
+    startGuestPeer();
+    scheduleRejoin(Math.min(15000, 5000 + rejoinTries * 2000));
+  }, ms);
+}
+document.addEventListener('visibilitychange', () => {
+  if (!role) return;
+  if (document.visibilityState === 'hidden') { if (role === 'guest') send({ t: 'bg', on: true }); return; }
+  lastRx = Date.now();                                        // grace period while the connection wakes up
+  if (peer && !peer.destroyed && peer.disconnected) { try { peer.reconnect(); } catch (e) {} }
+  if (role === 'guest') { send({ t: 'bg', on: false }); if (lost) scheduleRejoin(500); }
+});
+function startGuestPeer() {
+  if (!peerOK()) return;
+  if (peer) { try { peer.destroy(); } catch (e) {} }
+  conn = null; call = null; lost = true;
+  peer = new Peer({ debug: 1 });
+  peer.on('open', () => {
+    const id = PREFIX + roomCode;
+    attachConn(peer.connect(id, { reliable: true, metadata: { kind: 'ctl', cid: myCid } }));
+    fileConn = peer.connect(id, { reliable: true, metadata: { kind: 'files', cid: myCid } });
+    fileConn.on('error', e => log('Files: ' + (e.type || e.message)));
+    call = peer.call(id, media.stream);
+    if (call) wireCall(call);
+  });
+  peer.on('disconnected', () => { setTimeout(() => { if (peer && !peer.destroyed && peer.disconnected) { try { peer.reconnect(); } catch (e) {} } }, 1500); });
+  peer.on('error', e => {
+    log('Peer: ' + e.type);
+    if (e.type === 'peer-unavailable') { $('#emptyMsg').textContent = partnerSeen ? 'Host not reachable right now. Retrying…' : 'Room not found. Check the code, or ask the host to start the session.'; $('#rejoin').hidden = false; }
+    else if (['network', 'server-error', 'socket-error'].includes(e.type)) toast('Connection server hiccup, retrying…');
+  });
+  render();
+}
+$('#rejoin').onclick = () => { $('#emptyMsg').textContent = 'Reconnecting…'; rejoinTries = 0; startGuestPeer(); scheduleRejoin(6000); };
+
+/* heartbeats + watchdog */
+setInterval(() => {
+  if (!role) return;
+  if (role === 'host') broadcast(); else send({ t: 'hb', cam: media.src !== 'off', src: media.src });
+  if (conn && conn.open && !lost && !(role === 'host' && partnerBg) && Date.now() - lastRx > 4500) connLost();
+}, 1000);
+/* Handy online check */
+setInterval(async () => {
+  if (role !== 'host' || !dev.api) return;
+  try { dev.online = await dev.api.connected(); } catch (e) { dev.online = false; }
+  renderStatus();
+}, 15000);
+
+
+/* ---------------- Modal ---------------- */
+let modalKind = '';
+function modal(title, text, btns) {
+  $('#mTitle').textContent = title; $('#mText').textContent = text;
+  const box = $('#mBtns'); box.innerHTML = '';
+  for (const b of btns) {
+    const el = document.createElement('button');
+    el.className = 'btn ' + (b.cls || ''); el.textContent = b.label;
+    el.onclick = () => { if (!b.keep) closeModal(); if (b.fn) b.fn(el); };
+    box.appendChild(el);
+  }
+  $('#modal').hidden = false;
+}
+function closeModal() { $('#modal').hidden = true; modalKind = ''; }
+
+/* ---------------- Recording (host phone) ---------------- */
+const rec = { on: false, asking: false, consent: false, layout: store.get('recLayout', 'side'), chat: store.get('recChat', true), active: 'side', mr: null, chunks: [], t0: 0, cv: null, g: null, iv: null, dest: null, remoteGain: null, localSrc: null, remoteSrc: null, mime: '' };
+const recordings = [];
+function pickMime() {
+  if (!window.MediaRecorder) return null;
+  for (const m of ['video/mp4;codecs="avc1.42E01E,mp4a.40.2"', 'video/mp4', 'video/webm;codecs=vp9,opus', 'video/webm;codecs=vp8,opus', 'video/webm']) {
+    try { if (MediaRecorder.isTypeSupported(m)) return m; } catch (e) {}
+  }
+  return '';
+}
+const mb = n => n < 1e6 ? Math.max(1, Math.round(n / 1e3)) + ' KB' : (n / 1e6).toFixed(1) + ' MB';
+const fmt = s => { s = Math.max(0, Math.round(s)); return String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0'); };
+function partnerLive() { return conn && conn.open && !lost; }
+function askConsent() {
+  if (!partnerLive()) return;
+  rec.asking = true; send({ t: 'recask' });
+  toast('Asking ' + (partnerName || 'your partner') + ' to allow recording…');
+  clearTimeout(rec.askT);
+  rec.askT = setTimeout(() => { if (rec.asking) { rec.asking = false; send({ t: 'recoff' }); toast('No answer. Your partner is not being recorded.'); } }, 30000);
+}
+function onRecAnswer(ok) {
+  if (!rec.asking) return;
+  rec.asking = false; clearTimeout(rec.askT);
+  if (!ok) { toast((partnerName || 'Partner') + ' declined recording'); if (rec.on) toast('Recording continues with only you in it'); return; }
+  rec.consent = true;
+  if (!rec.on) recStart(); else { recWireAudio(); broadcast(); toast((partnerName || 'Partner') + ' is now in the recording'); }
+}
+function recButton() {
+  if (rec.on) { recStop(); return; }
+  if (pickMime() === null) { toast('This browser cannot record'); return; }
+  rec.consent = false;
+  if (partnerLive()) askConsent();
+  else { recStart(); toast('Recording you only. If a partner joins, they\'ll be asked first.'); }
+}
+function fitDraw(g, v, x, y, w, h, mirror, contain) {
+  const vw = v.videoWidth, vh = v.videoHeight; if (!vw || !vh) return false;
+  const s = contain ? Math.min(w / vw, h / vh) : Math.max(w / vw, h / vh), dw = vw * s, dh = vh * s;
+  g.save(); g.beginPath(); g.rect(x, y, w, h); g.clip();
+  if (mirror) { g.translate(x + w, y); g.scale(-1, 1); g.drawImage(v, (w - dw) / 2, (h - dh) / 2, dw, dh); }
+  else g.drawImage(v, x + (w - dw) / 2, y + (h - dh) / 2, dw, dh);
+  g.restore(); return true;
+}
+function recTile(g, ok, v, x, y, w, h, mirror, contain, label) {
+  if (!ok || !fitDraw(g, v, x, y, w, h, mirror, contain)) {
+    g.fillStyle = '#16131a'; g.fillRect(x, y, w, h);
+    g.fillStyle = '#6f6672'; g.font = '600 26px system-ui,sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle';
+    g.fillText(label + ' · camera off', x + w / 2, y + h / 2);
+  }
+  g.font = '700 22px system-ui,sans-serif'; g.textAlign = 'left'; g.textBaseline = 'top';
+  const tw = g.measureText(label).width;
+  g.fillStyle = 'rgba(0,0,0,.55)'; g.fillRect(x + 14, y + 14, tw + 20, 34);
+  g.fillStyle = '#fff'; g.fillText(label, x + 24, y + 20);
+}
+function clip(g, text, maxW) {
+  if (g.measureText(text).width <= maxW) return text;
+  let lo = 0, hi = text.length;
+  while (lo < hi) { const mid = (lo + hi + 1) >> 1; if (g.measureText(text.slice(0, mid) + '…').width <= maxW) lo = mid; else hi = mid - 1; }
+  return text.slice(0, lo) + '…';
+}
+function recChatLines() {
+  return chatHistory.filter(c => c.t >= rec.t0 && (c.me || rec.consent));
+}
+function drawChat(g, x, y, w, h, lines, max, bg) {
+  if (bg) { g.fillStyle = bg; g.fillRect(x, y, w, h); }
+  const list = lines.slice(-max), lh = h / max;
+  g.textBaseline = 'middle'; g.textAlign = 'left';
+  list.forEach((c, i) => {
+    const cy = y + lh * (i + 0.5) + (max - list.length) * lh;
+    g.font = '700 24px system-ui,sans-serif'; g.fillStyle = c.me ? '#ff8a78' : '#8fe3b9';
+    const name = c.who + ': '; g.fillText(name, x + 22, cy);
+    const nw = g.measureText(name).width;
+    g.font = '500 24px system-ui,sans-serif'; g.fillStyle = '#fff';
+    g.fillText(clip(g, c.text, w - 44 - nw), x + 22 + nw, cy);
+  });
+}
+function recDraw() {
+  const g = rec.g, W = rec.cv.width, H = rec.cv.height, L = rec.active;
+  g.fillStyle = '#000'; g.fillRect(0, 0, W, H);
+  const rv = $('#remote'), sv = $('#self');
+  const partner = rec.consent && partnerLive() && !!rv.srcObject && rv.videoWidth > 0 && remoteCam !== false;
+  const me = media.src !== 'off' && sv.videoWidth > 0;
+  const meMir = false;   // recordings show the true (un-mirrored) view
+  const meFit = media.src === 'media' || media.src === 'screen';
+  const pFit = remoteSrc === 'media' || remoteSrc === 'screen';
+  const pName = partnerName || 'Partner';
+  const lines = rec.chat ? recChatLines() : [];
+  if (L === 'side') {
+    const band = rec.chat ? 168 : 0, vh = H - band;
+    recTile(g, partner, rv, 0, 0, W / 2, vh, false, pFit, rec.consent ? pName : pName + ' (not recorded)');
+    recTile(g, me, sv, W / 2, 0, W / 2, vh, meMir, meFit, 'Me');
+    g.fillStyle = '#000'; g.fillRect(W / 2 - 2, 0, 4, vh);
+    if (band) drawChat(g, 0, vh, W, band, lines, 4, '#121015');
+  } else {
+    if (L === 'partner') recTile(g, partner, rv, 0, 0, W, H, false, pFit, pName);
+    else if (L === 'me' || !partner) recTile(g, me, sv, 0, 0, W, H, meMir, meFit, 'Me');
+    else { recTile(g, partner, rv, 0, 0, W, H / 2, false, pFit, pName); recTile(g, me, sv, 0, H / 2, W, H / 2, meMir, meFit, 'Me'); g.fillStyle = '#000'; g.fillRect(0, H / 2 - 2, W, 4); }
+    const recent = lines.filter(c => Date.now() - c.t < 12000);
+    if (recent.length) drawChat(g, 0, H - 230, W, 230, recent, 5, 'rgba(0,0,0,.55)');
+  }
+}
+function recWireAudio() {
+  if (!rec.on || !rec.dest) return;
+  const a = getAC(); if (!a) return;
+  for (const n of [rec.localSrc, rec.remoteSrc]) { try { n && n.disconnect(); } catch (e) {} }
+  rec.localSrc = rec.remoteSrc = null;
+  try {
+    if (media.mic && media.mic.readyState === 'live') { rec.localSrc = a.createMediaStreamSource(new MediaStream([media.mic])); rec.localSrc.connect(rec.dest); }
+    const rs = $('#remote').srcObject;
+    if (rs && rs.getAudioTracks().length) { rec.remoteSrc = a.createMediaStreamSource(rs); rec.remoteSrc.connect(rec.remoteGain); }
+  } catch (e) { log('Rec audio: ' + e.message); }
+  rec.remoteGain.gain.value = (rec.consent && partnerLive() && rec.active !== 'me') ? 1 : 0;
+}
+function recStart() {
+  const mime = pickMime(); if (mime === null) { toast('This browser cannot record'); return; }
+  const a = getAC();
+  rec.active = rec.layout;
+  rec.cv = document.createElement('canvas'); rec.cv.width = rec.active === 'side' ? 1280 : 720; rec.cv.height = rec.active === 'side' ? 720 : 1280; rec.g = rec.cv.getContext('2d');
+  if (!rec.cv.captureStream) { toast('This browser cannot record'); return; }
+  rec.dest = a.createMediaStreamDestination(); rec.remoteGain = a.createGain(); rec.remoteGain.connect(rec.dest);
+  const stream = new MediaStream([...rec.cv.captureStream(30).getVideoTracks(), ...rec.dest.stream.getAudioTracks()]);
+  try { rec.mr = new MediaRecorder(stream, Object.assign({ videoBitsPerSecond: 2500000, audioBitsPerSecond: 128000 }, mime ? { mimeType: mime } : {})); }
+  catch (e) { toast('Could not start recording'); log('Rec: ' + e.message); return; }
+  rec.mime = rec.mr.mimeType || mime || 'video/webm';
+  rec.chunks = [];
+  rec.mr.ondataavailable = e => { if (e.data && e.data.size) rec.chunks.push(e.data); };
+  rec.mr.onstop = recFinish;
+  rec.on = true; rec.t0 = Date.now();
+  recWireAudio(); recDraw();
+  rec.iv = setInterval(recDraw, 1000 / 30);
+  rec.mr.start(1000);
+  broadcast(); renderRec(); log('Recording started');
+}
+function recStop() {
+  if (!rec.on) return;
+  rec.on = false; clearInterval(rec.iv); rec.dur = (Date.now() - rec.t0) / 1000;
+  try { if (rec.mr && rec.mr.state !== 'inactive') rec.mr.stop(); } catch (e) { recFinish(); }
+  for (const n of [rec.localSrc, rec.remoteSrc, rec.remoteGain]) { try { n && n.disconnect(); } catch (e) {} }
+  rec.localSrc = rec.remoteSrc = null;
+  rec.consent = false; rec.asking = false;
+  broadcast(); renderRec();
+}
+function recFinish() {
+  if (!rec.chunks.length) { toast('Recording was empty'); return; }
+  const type = rec.mime.split(';')[0];
+  const blob = new Blob(rec.chunks, { type }); rec.chunks = [];
+  const d = new Date(), p = n => String(n).padStart(2, '0');
+  const name = `handy-link-${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}_${p(d.getHours())}-${p(d.getMinutes())}.${type.includes('mp4') ? 'mp4' : 'webm'}`;
+  const r = { blob, name, dur: rec.dur || 0, saved: false };
+  recordings.push(r); renderRecList();
+  modal('Recording ready', `${fmt(r.dur)} long, ${(blob.size / 1e6).toFixed(1)} MB. It only lives in this page until you save it.`, [
+    { label: 'Later', fn: () => toast('You can find it under Recordings in the controls') },
+    { label: 'Save', cls: 'pri', fn: () => saveRec(r) }
+  ]);
+}
+async function saveRec(r) {
+  const file = new File([r.blob], r.name, { type: r.blob.type });
+  if (navigator.canShare && navigator.share) {
+    try { if (navigator.canShare({ files: [file] })) { await navigator.share({ files: [file] }); r.saved = true; renderRecList(); return; } }
+    catch (e) { if (e.name === 'AbortError') return; }
+  }
+  const u = URL.createObjectURL(r.blob);
+  const el = document.createElement('a'); el.href = u; el.download = r.name;
+  document.body.appendChild(el); el.click(); el.remove();
+  setTimeout(() => URL.revokeObjectURL(u), 60000);
+  r.saved = true; renderRecList();
+}
+function renderRecList() {
+  const box = $('#recList'); box.innerHTML = '';
+  if (!recordings.length) return;
+  const h = document.createElement('div'); h.className = 'lab note'; h.style.marginTop = '12px'; h.textContent = 'Recordings (this session)'; box.appendChild(h);
+  recordings.forEach(r => {
+    const row = document.createElement('div'); row.className = 'recItem';
+    const t = document.createElement('span'); t.textContent = `${fmt(r.dur)} · ${mb(r.blob.size)}${r.saved ? ' · saved' : ''}`;
+    const b = document.createElement('button'); b.className = 'btn sm'; b.textContent = 'Save'; b.onclick = () => saveRec(r);
+    row.append(t, b); box.appendChild(row);
+  });
+}
+function renderRec() {
+  const p = $('#pRec');
+  if (role === 'host') {
+    $('#bRec').hidden = false;
+    $('#bRec').classList.toggle('recon', rec.on);
+    p.hidden = !rec.on;
+    if (rec.on) p.lastElementChild.textContent = 'REC ' + fmt((Date.now() - rec.t0) / 1000) + (rec.consent ? '' : ' (you)');
+  } else {
+    $('#bRec').hidden = true;
+    p.hidden = !(role === 'guest' && guestRec);
+    p.lastElementChild.textContent = 'Being recorded · tap to stop';
+  }
+}
+setInterval(() => { if (rec.on) { renderRec(); if (rec.remoteGain) rec.remoteGain.gain.value = (rec.consent && partnerLive() && rec.active !== 'me') ? 1 : 0; } }, 1000);
+$('#bRec').onclick = () => { if (role === 'host') recButton(); };
+$('#pRec').onclick = () => {
+  if (role === 'guest' && guestRec) modal('Stop the recording?', 'The host keeps what was recorded until now. Nothing after this point is recorded.', [
+    { label: 'Keep going' }, { label: 'Stop it', cls: 'pri', fn: () => send({ t: 'recstop' }) }
+  ]);
+  else if (role === 'host' && rec.on) recStop();
+};
+window.addEventListener('beforeunload', e => { if (rec.on || unsavedCount()) { e.preventDefault(); e.returnValue = ''; } });
+
+
+/* ---------------- Mic level meter ---------------- */
+const meter = { an: null, src: null, buf: null, track: null, lvl: 0 };
+function meterSetup() {
+  if (!media.mic || media.mic === meter.track) return;
+  const a = getAC(); if (!a) return;
+  try { meter.src && meter.src.disconnect(); } catch (e) {}
+  try {
+    if (!meter.an) { meter.an = a.createAnalyser(); meter.an.fftSize = 512; meter.buf = new Float32Array(meter.an.fftSize); }
+    meter.src = a.createMediaStreamSource(new MediaStream([media.mic])); meter.src.connect(meter.an);
+    meter.track = media.mic;
+  } catch (e) { log('Mic meter: ' + e.message); }
+}
+setInterval(() => {
+  if (!role) return;
+  meterSetup();
+  let target = 0;
+  if (meter.an && media.mic && media.micOn && media.mic.readyState === 'live') {
+    meter.an.getFloatTimeDomainData(meter.buf);
+    let sum = 0; for (let i = 0; i < meter.buf.length; i++) sum += meter.buf[i] * meter.buf[i];
+    target = Math.min(1, Math.sqrt(sum / meter.buf.length) * 7);
+  }
+  meter.lvl = !media.micOn ? 0 : target > meter.lvl ? target : meter.lvl * 0.8 + target * 0.2;
+  $('#micLvl').style.height = Math.round(meter.lvl * 100) + '%';
+}, 70);
+
+/* ---------------- Hide controls ---------------- */
+$('#bHide').onclick = e => { e.stopPropagation(); $('#session').classList.add('ui-off'); $('#chatInput').blur(); toast('Tap anywhere to bring the controls back'); };
+$('#session').addEventListener('click', e => {
+  if (!$('#session').classList.contains('ui-off')) return;
+  if (e.target.closest('#pRec') || e.target.closest('#tapPlay')) return;
+  e.preventDefault(); e.stopPropagation(); $('#session').classList.remove('ui-off');
+}, true);
+
+/* ---------------- Chat ---------------- */
+const chatHistory = [];
+let unread = 0;
+function addChat(text, me, who) {
+  chatHistory.push({ who: me ? 'Me' : who, text, me, t: Date.now() }); if (chatHistory.length > 200) chatHistory.shift();
+  const el = document.createElement('div'); el.className = 'msg' + (me ? ' me' : '');
+  if (!me) { const s = document.createElement('small'); s.textContent = who; el.appendChild(s); }
+  el.appendChild(document.createTextNode(text));
+  $('#chatEmpty').hidden = true;
+  const list = $('#chatList'); list.appendChild(el); list.scrollTop = list.scrollHeight;
+  if (!me && $('#chatPanel').hidden) { unread++; renderBadge(); popChat(text, who); }
+}
+function popChat(text, who) {
+  const box = $('#chatPop'); const el = document.createElement('div'); el.className = 'msg';
+  const s = document.createElement('small'); s.textContent = who;
+  el.append(s, document.createTextNode(text.length > 140 ? text.slice(0, 140) + '…' : text));
+  box.appendChild(el); while (box.children.length > 3) box.firstChild.remove();
+  setTimeout(() => el.remove(), 7000);
+}
+function renderBadge() { const b = $('#chatBadge'); b.hidden = !unread; b.textContent = unread > 9 ? '9+' : String(unread); }
+function openChat() {
+  $('#mediaPanel').hidden = true; $('#chatPanel').hidden = false;
+  unread = 0; renderBadge(); $('#chatPop').innerHTML = '';
+  const l = $('#chatList'); l.scrollTop = l.scrollHeight;
+  $('#chatInput').focus();
+}
+$('#bChat').onclick = () => { if ($('#chatPanel').hidden) openChat(); else { $('#chatPanel').hidden = true; $('#chatInput').blur(); } };
+$('#chatClose').onclick = () => { $('#chatPanel').hidden = true; $('#chatInput').blur(); };
+$('#chatForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const t = $('#chatInput').value.trim().slice(0, 500); if (!t) return;
+  if (!(conn && conn.open && !lost)) { toast('Not connected right now'); return; }
+  send({ t: 'chat', text: t }); addChat(t, true);
+  $('#chatInput').value = ''; $('#chatInput').focus();
+});
+function clearChat() {
+  chatHistory.length = 0; $('#session').classList.remove('ui-off');
+  const l = $('#chatList'); l.innerHTML = ''; const p = document.createElement('p'); p.className = 'note'; p.id = 'chatEmpty';
+  p.textContent = 'Messages only live on your two phones and disappear when the session ends.'; l.appendChild(p);
+  $('#chatPop').innerHTML = ''; unread = 0; renderBadge(); $('#chatPanel').hidden = true;
+}
+if (window.visualViewport) {   /* keep the chat box above the phone keyboard */
+  const fit = () => { const vv = window.visualViewport; const off = Math.max(0, window.innerHeight - vv.height - vv.offsetTop); $('#chatPanel').style.bottom = off + 'px'; $('#mediaPanel').style.bottom = off + 'px'; };
+  window.visualViewport.addEventListener('resize', fit); window.visualViewport.addEventListener('scroll', fit);
+}
+
+/* ---------------- Navigation / setup ---------------- */
+$$('[data-back]').forEach(b => b.onclick = () => show('home'));
+$('#goHost').onclick = () => show('host');
+$('#goJoin').onclick = () => { const c = $('#homeCode').value.trim().toLowerCase(); if (!c) { toast('Enter the room code'); return; } $('#jCode').value = c; show('join'); };
+
+/* host setup fields */
+{
+  const s = store.get('host', null);
+  if (s) { $('#hKey').value = s.key || ''; $('#hApp').value = s.app || ''; if (s.app) $('details').open = true; for (const [id, k] of [['#hMax', 'maxSpeed'], ['#hCeil', 'ceil'], ['#hFloor', 'floor']]) if (s[k] != null) $(id).value = s[k]; }
+  const sync = () => {
+    let fl = +$('#hFloor').value, ce = +$('#hCeil').value;
+    if (ce - fl < 10) { if (document.activeElement === $('#hFloor')) { fl = ce - 10; $('#hFloor').value = fl; } else { ce = fl + 10; $('#hCeil').value = ce; } }
+    $('#hMaxOut').textContent = $('#hMax').value + '%'; $('#hCeilOut').textContent = ce + '%'; $('#hFloorOut').textContent = fl + '%';
+  };
+  ['#hMax', '#hCeil', '#hFloor'].forEach(id => $(id).addEventListener('input', sync)); sync();
+}
+function hostApi() { const key = $('#hKey').value.trim(); if (!key) { toast('Paste your connection key first'); return null; } return new HandyAPI(key, $('#hApp').value); }
+$('#hTest').onclick = async () => {
+  const api = hostApi(); if (!api) return;
+  const st = $('#hStatus'); st.className = 'status'; st.textContent = 'Checking…';
+  try {
+    const ok = await api.connected();
+    st.className = 'status ' + (ok ? 'ok' : 'bad');
+    st.textContent = ok ? 'Handy is online (API ' + (api.v3 ? 'v3' : 'v2') + ').' : 'Handy not online. Turn on Wi-Fi mode on the device and try again.';
+  } catch (e) {
+    st.className = 'status bad';
+    st.textContent = (e.status === 401 || e.status === 403) ? 'Application ID was refused.' : 'Could not reach Handy (' + e.message + '). If you have firmware 4, add an Application ID.';
+  }
+};
+$('#hJiggle').onclick = async () => {
+  const api = hostApi(); if (!api) return;
+  const st = $('#hStatus'); st.className = 'status'; st.textContent = 'Sending a slow test stroke…';
+  try {
+    await api.setMode(0); await api.hampStart(); await api.velocity(15);
+    setTimeout(() => api.hampStop().catch(() => {}), 2500);
+    st.className = 'status ok'; st.textContent = 'Test sent. It should move slowly for about 2 seconds.';
+  } catch (e) { st.className = 'status bad'; st.textContent = 'Test move failed: ' + e.message; }
+};
+$('#hStart').onclick = async () => {
+  getAC();
+  const api = hostApi(); if (!api) return;
+  lim.maxSpeed = +$('#hMax').value; lim.floor = +$('#hFloor').value; lim.ceil = +$('#hCeil').value;
+  lim.allow = $('#hAllow').checked; lim.autostop = $('#hAuto').checked;
+  partnerName = ''; rec.consent = false; rec.asking = false; partnerShowing = null; partnerAllowSave = true; remoteCam = true;
+  if ($('#hRemember').checked) store.set('host', { key: api.key, app: api.appId, maxSpeed: lim.maxSpeed, floor: lim.floor, ceil: lim.ceil });
+  else store.del('host');
+  role = 'host'; dev.api = api; dev.reset(); dev.online = null; dev.lastErr = '';
+  Object.assign(ctl, { run: false, intensity: 40, pattern: 'steady', min: 0, max: 100, mode: 'hamp' });
+  partnerSeen = false; lost = false; conn = null; call = null;
+  $('#hStart').disabled = true;
+  await initMedia($('#hCam').checked, $('#hMic').checked);
+  $('#hStart').disabled = false;
+  show('session'); $('#remoteEmpty').hidden = false; $('#rejoin').hidden = true;
+  keepAwake(); render(); renderRec(); renderRecList(); renderSaved(); renderSaveBtn(); startHostPeer();
+  api.connected().then(v => { dev.online = v; if (!v) toast('Handy looks offline. Check its Wi-Fi.'); renderStatus(); }).catch(e => { dev.online = false; log('Check: ' + e.message); renderStatus(); });
+};
+$('#jStart').onclick = async () => {
+  getAC();
+  const c = $('#jCode').value.trim().toLowerCase(); if (!c) { toast('Enter the room code'); return; }
+  role = 'guest'; roomCode = c; partnerSeen = false; remoteAllow = true; remoteHandy = null; lost = false; guestRec = false;
+  guestName = $('#jName').value.trim().slice(0, 24); store.set('name', guestName); remoteCam = true;
+  gal.allowSave = true; $('#mpAllow').checked = true;
+  $('#jStart').disabled = true;
+  await initMedia($('#jCam').checked, $('#jMic').checked);
+  $('#jStart').disabled = false;
+  show('session'); $('#remoteEmpty').hidden = false;
+  keepAwake(); startGuestPeer(); render(); renderRec(); renderMediaPanel();
+};
+
+/* invite buttons */
+$('#invCopy').onclick = async () => { const u = $('#invLink').textContent; try { await navigator.clipboard.writeText(u); toast('Link copied'); } catch (e) { toast('Copy failed. Long-press the link to copy it.'); } };
+$('#invShare').onclick = async () => { const u = $('#invLink').textContent; if (navigator.share) { try { await navigator.share({ title: 'Join my Handy Link session', url: u }); } catch (e) {} } else $('#invCopy').click(); };
+
+/* end session (tap twice) */
+{
+  const b = $('#bEnd'); let armed = 0;
+  b.onclick = () => {
+    if (Date.now() - armed > 3000) { armed = Date.now(); b.classList.add('arm'); b.textContent = 'End?'; setTimeout(() => { if (Date.now() - armed >= 2900) resetEnd(); }, 3000); return; }
+    resetEnd();
+    const n = role === 'host' ? unsavedCount() : 0;
+    if (n) modal('Save before you go?', n + (n === 1 ? ' file' : ' files') + ' from this session (recordings and media you saved) will be lost if you leave now.', [
+      { label: 'Leave anyway', fn: leave }, { label: 'Save all', cls: 'pri', fn: () => exportFiles(null) }
+    ]);
+    else leave();
+  };
+  const svg = b.innerHTML;
+  function resetEnd() { armed = 0; b.classList.remove('arm'); b.innerHTML = svg; }
+}
+function leave() {
+  if (role === 'host') { ctl.run = false; dev.panic(); recStop(); }
+  guestRec = false; $('#pRec').hidden = true;
+  stopShow(); stopScreen(); clearInterval(gal.iv);
+  gal.items.forEach(it => { try { it.el.pause(); } catch (e) {} URL.revokeObjectURL(it.url); });
+  gal.items = []; $('#mediaStash').innerHTML = ''; $('#mediaPanel').hidden = true;
+  try { fileConn && fileConn.close(); } catch (e) {} fileConn = null;
+  if (media.mic) media.mic.stop();
+  saved.length = 0; recordings.length = 0; partnerShowing = null; remoteCam = true; remoteSrc = 'camera'; partnerBg = false; partnerCid = '';
+  clearTimeout(rejoinT); $('#remote').classList.remove('fit');
+  renderSaveBtn(); renderSaved(); renderRecList(); clearChat();
+  try { meter.src && meter.src.disconnect(); } catch (e) {} meter.track = null; meter.lvl = 0; $('#micLvl').style.height = '0%';
+  for (const x of [conn, call]) { try { x && x.close(); } catch (e) {} }
+  try { peer && peer.destroy(); } catch (e) {}
+  conn = call = peer = null;
+  if (media.stream) media.stream.getTracks().forEach(t => t.stop());
+  $('#remote').srcObject = null; $('#self').srcObject = null;
+  try { wake && wake.release(); } catch (e) {} wake = null;
+  role = null; dev.api = null;
+  history.replaceState(null, '', location.pathname);
+  show('home');
+}
+window.addEventListener('pagehide', () => { if (role === 'host' && dev.api) { dev.api.hampStop(true).catch(() => {}); } });
+
+$('#jName').value = store.get('name', '');
+/* deep link ?room=code */
+{
+  const room = new URLSearchParams(location.search).get('room');
+  if (room) { $('#jCode').value = room.toLowerCase(); show('join'); }
+}
+render();
+}
+</script>
+</body>
+</html>
